@@ -1,0 +1,23 @@
+name: Provas em Lean
+
+on:
+  push:
+    paths: ["lean/**", "src/gen_lean.py", "data/cf88.json", "data/refs.json", ".github/workflows/lean.yml"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Os dados em Lean correspondem aos JSON do pipeline
+        run: |
+          python3 src/gen_lean.py
+          git diff --exit-code lean/CF88/Dados.lean
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          build: true
+          test: false
+          lint: false
