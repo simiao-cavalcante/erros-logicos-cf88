@@ -48,7 +48,7 @@ O padrão mais comum: 44 vezes uma emenda acrescentou inciso no fim de uma lista
 9)
 O estudo americano foi criticado porque o Lean só guardava o texto como string e quem achava as contradições era o LLM.
 
-Aqui o Lean prova a estrutura e as faixas numéricas que transcrevi à mão. Dos 8 erros graves, 4 têm prova em Lean; 4 vêm só da leitura por IA.
+Aqui o Lean prova a estrutura e os 8 erros graves, que traduzi à mão norma por norma. Quem achou 5 deles foi a IA: o Lean confirma, mas não acha sozinho.
 
 10)
 Relatório interativo, com mapa dos artigos e todos os achados:

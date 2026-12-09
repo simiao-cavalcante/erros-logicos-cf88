@@ -145,9 +145,93 @@ w("]\n")
 NOMES = {"cf144_I": "CF:art144:incI", "cf144_III": "CF:art144:incIII", "cf144_VI": "CF:art144:incVI",
          "cf144_VII": "CF:art144:incVII", "cf144A_par5": "CF:art144-A:par5",
          "adct107": "ADCT:art107:caput", "adct107A_par6": "ADCT:art107-A:par6", "adct121_parunico": "ADCT:art121:parunico"}
+NOMES_I = {f"i_{k}" for k in NOMES}
 w("/-- Índices de dispositivos citados nos teoremas de exemplo (conferidos contra `rotulos` nas provas). -/")
 for k, v in NOMES.items():
     w(f"def i_{k} : Nat := {idx[v]}  -- {v}")
+w("")
+
+# ---- textos de apoio aos erros graves, como listas de palavras (minúsculas) ----
+TOK = re.compile(r"[a-zà-úç0-9º]+(?:-[a-z0-9]+)?", re.I)
+
+
+def palavras(uid):
+    return [x.lower() for x in TOK.findall(byid[uid]["texto"])]
+
+
+TEXTOS = {
+    "cf144_8A": "CF:art144:par8-A", "cf144_8A_I": "CF:art144:par8-A:incI", "cf144_8A_II": "CF:art144:par8-A:incII",
+    "cf144_8A_II_a": "CF:art144:par8-A:incII:alia", "cf144_8A_II_b": "CF:art144:par8-A:incII:alib",
+    "cf144_8A_II_c": "CF:art144:par8-A:incII:alic", "cf144_8A_II_d": "CF:art144:par8-A:incII:alid",
+    "cf144_8A_III": "CF:art144:par8-A:incIII",
+    "adct115": "ADCT:art115:caput", "adct116": "ADCT:art116:caput", "adct116A": "ADCT:art116-A:caput",
+    "adct117": "ADCT:art117:caput", "adct123": "ADCT:art123:caput",
+    "cf159_I_a": "CF:art159:incI:alia", "cf159_I_b": "CF:art159:incI:alib", "cf135": "CF:art135:caput",
+}
+w("/-! ## Textos de apoio aos erros graves (palavras em minúsculas, na ordem do texto) -/")
+for k, v in TEXTOS.items():
+    w(f"/-- {v} -/")
+    w(f"def p_{k} : List String := [{', '.join(lstr(x) for x in palavras(v))}]")
+    if f"i_{k}" not in NOMES_I:
+        w(f"def i_{k} : Nat := {idx[v]}")
+w("")
+# ADCT 123: todos os dispositivos do artigo
+art123 = [u for u in order if u.startswith("ADCT:art123:")]
+w(f"/-- Dispositivos do art. 123 do ADCT: {art123}. -/")
+w(f"def dispositivosADCT123 : List Nat := [{', '.join(str(idx[u]) for u in art123)}]")
+w("")
+# Capítulo IV do Título IV: títulos das Seções. No HTML, os títulos antigos estão riscados (line-through)
+H = json.loads((D / "headers.json").read_text())
+st = next(k for k, (_, t) in enumerate(H) if t.upper() == "DAS FUNÇÕES ESSENCIAIS À JUSTIÇA")
+en = next(k for k in range(st + 1, len(H)) if H[k][1].upper().startswith(("TÍTULO", "CAPÍTULO")))
+sec, cur = {}, None
+for _, t in H[st + 1:en]:
+    m = re.match(r"Seção ([IVX]+)$", t, re.I)
+    if m:
+        cur = roman(m.group(1).upper())
+        continue
+    sec.setdefault(cur, []).append(t)
+html = (ROOT / "raw" / "cf88.htm").read_bytes().decode("cp1252")
+riscado = {re.sub(r"\s+", " ", x).strip().upper() for x in re.findall(r"line-through[^>]*>\s*([^<]+)<", html)}
+atual, velhos_de = {}, {}
+for n, ts in sec.items():
+    *velhos, novo = ts
+    assert novo.upper() not in riscado, novo
+    for v in velhos:
+        assert v.upper() in riscado, v  # o título antigo aparece riscado no HTML
+    atual[n] = novo
+    velhos_de[n] = velhos
+
+
+def nota_apos(titulo):
+    """EC indicada na nota '(Redação dada pela Emenda Constitucional nº N, de AAAA)' logo após o título vigente."""
+    txt = re.sub(r"<[^>]+>", " ", html)
+    txt = re.sub(r"\s+", " ", txt)
+    m = re.search(re.escape(titulo) + r" \(Redação dada pela Emenda Constitucional nº (\d+), de (\d{4})\)", txt, re.I)
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
+# Retrato de 1998 (EC 19, que deu ao art. 135 a redação atual): vale o título vigente quando ele é de 1998
+# ou anterior; quando é posterior, vale o último título riscado.
+em1998 = {}
+for n in sorted(atual):
+    ec = nota_apos(atual[n])
+    if ec is None or ec[1] <= 1998:
+        em1998[n] = atual[n]
+    elif velhos_de[n]:
+        em1998[n] = velhos_de[n][-1]
+assert nota_apos(atual[2]) == (19, 1998) and nota_apos(atual[3]) == (80, 2014) and nota_apos(atual[4]) == (80, 2014)
+
+
+def tw(t):
+    return "[" + ", ".join(lstr(x.lower()) for x in TOK.findall(t)) + "]"
+
+
+w("/-- Títulos vigentes das Seções do Capítulo IV do Título IV (Das Funções Essenciais à Justiça). -/")
+w("def secoesFuncoesEssenciais : List (Nat × List String) := [" + ", ".join(f"({n}, {tw(t)})" for n, t in sorted(atual.items())) + "]")
+w("/-- Títulos em 1998, quando a EC 19 deu ao art. 135 a redação atual. O da Seção II é da própria EC 19;")
+w("    o da Seção III foi trocado pela EC 80/2014 e aparece riscado no HTML do Planalto. A Seção IV não existia. -/")
+w("def secoesFuncoesEssenciais1998 : List (Nat × List String) := [" + ", ".join(f"({n}, {tw(t)})" for n, t in sorted(em1998.items())) + "]")
 w("")
 w(f"/-- Contagens de referência, calculadas pelo pipeline em Python, para o Lean reconferir. -/")
 w(f"def esperadoVigentes : Nat := {bin(mask).count('1')}")

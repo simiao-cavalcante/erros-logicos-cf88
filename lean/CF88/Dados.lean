@@ -5340,6 +5340,65 @@ def i_adct107 : Nat := 3246  -- ADCT:art107:caput
 def i_adct107A_par6 : Nat := 3256  -- ADCT:art107-A:par6
 def i_adct121_parunico : Nat := 3334  -- ADCT:art121:parunico
 
+/-! ## Textos de apoio aos erros graves (palavras em minúsculas, na ordem do texto) -/
+/-- CF:art144:par8-A -/
+def p_cf144_8A : List String := ["os", "municípios", "poderão", "constituir", "polícias", "municipais", "de", "natureza", "civil", "organizadas", "em", "carreira", "para", "a", "realização", "de", "ações", "de", "policiamento", "ostensivo", "e", "comunitário", "obedecido", "o", "seguinte"]
+def i_cf144_8A : Nat := 1578
+/-- CF:art144:par8-A:incI -/
+def p_cf144_8A_I : List String := ["será", "realizada", "a", "acreditação", "periódica", "pelo", "conselho", "estadual", "de", "segurança", "pública", "e", "defesa", "social", "em", "conformidade", "com", "a", "padronização", "nacional", "prevista", "em", "lei", "federal"]
+def i_cf144_8A_I : Nat := 1579
+/-- CF:art144:par8-A:incII -/
+def p_cf144_8A_II : List String := ["para", "a", "criação", "da", "polícia", "municipal", "são", "elegíveis", "os", "municípios", "que"]
+def i_cf144_8A_II : Nat := 1580
+/-- CF:art144:par8-A:incII:alia -/
+def p_cf144_8A_II_a : List String := ["demonstrem", "capacidade", "financeira", "por", "meio", "de", "receita", "própria", "compatível", "com", "a", "manutenção", "da", "corporação"]
+def i_cf144_8A_II_a : Nat := 1581
+/-- CF:art144:par8-A:incII:alib -/
+def p_cf144_8A_II_b : List String := ["demonstrem", "o", "cumprimento", "integral", "da", "legislação", "a", "que", "se", "refere", "o", "8º", "deste", "artigo", "na", "hipótese", "de", "já", "existir", "guarda", "municipal"]
+def i_cf144_8A_II_b : Nat := 1582
+/-- CF:art144:par8-A:incII:alic -/
+def p_cf144_8A_II_c : List String := ["realizem", "a", "formação", "de", "acordo", "com", "os", "parâmetros", "nacionais", "básicos"]
+def i_cf144_8A_II_c : Nat := 1583
+/-- CF:art144:par8-A:incII:alid -/
+def p_cf144_8A_II_d : List String := ["já", "tenham", "realizado", "a", "pactuação", "prevista", "no", "inciso", "i", "deste", "parágrafo", "que", "assegure", "a", "integração", "das", "ações", "de", "policiamento", "ostensivo", "e", "comunitário"]
+def i_cf144_8A_II_d : Nat := 1584
+/-- CF:art144:par8-A:incIII -/
+def p_cf144_8A_III : List String := ["é", "vedada", "a", "coexistência", "no", "âmbito", "do", "mesmo", "município", "de", "órgão", "municipal", "de", "segurança", "pública", "com", "atribuições", "sobrepostas"]
+def i_cf144_8A_III : Nat := 1585
+/-- ADCT:art115:caput -/
+def p_adct115 : List String := ["fica", "excepcionalmente", "autorizado", "o", "parcelamento", "das", "contribuições", "previdenciárias", "e", "dos", "demais", "débitos", "dos", "estados", "do", "distrito", "federal", "e", "dos", "municípios", "incluídas", "suas", "autarquias", "e", "fundações", "com", "os", "respectivos", "regimes", "próprios", "de", "previdência", "social", "com", "vencimento", "até", "31", "de", "agosto", "de", "2025", "inclusive", "os", "parcelados", "anteriormente", "no", "prazo", "máximo", "de", "300", "trezentas", "prestações", "mensais", "mediante", "autorização", "em", "lei", "específica", "do", "ente", "federativo", "desde", "que", "comprovem", "em", "até", "15", "quinze", "meses", "após", "a", "data", "da", "promulgação", "da", "alteração", "deste", "caput", "ter", "aderido", "ao", "programa", "de", "regularidade", "previdenciária", "junto", "ao", "ministério", "da", "previdência", "social", "e", "alterado", "a", "respectiva", "legislação", "do", "regime", "próprio", "de", "previdência", "social", "para", "atendimento", "das", "seguintes", "condições", "cumulativamente"]
+def i_adct115 : Nat := 3273
+/-- ADCT:art116:caput -/
+def p_adct116 : List String := ["fica", "excepcionalmente", "autorizado", "o", "parcelamento", "dos", "débitos", "decorrentes", "de", "contribuições", "previdenciárias", "dos", "municípios", "incluídas", "suas", "autarquias", "e", "fundações", "com", "o", "regime", "geral", "de", "previdência", "social", "com", "vencimento", "até", "31", "de", "agosto", "de", "2025", "ainda", "que", "em", "fase", "de", "execução", "fiscal", "ajuizada", "inclusive", "os", "decorrentes", "do", "descumprimento", "de", "obrigações", "acessórias", "e", "os", "que", "tenham", "sido", "objeto", "de", "parcelamento", "anterior", "não", "integralmente", "quitado", "no", "prazo", "máximo", "de", "300", "trezentas", "prestações", "mensais"]
+def i_adct116 : Nat := 3281
+/-- ADCT:art116-A:caput -/
+def p_adct116A : List String := ["fica", "excepcionalmente", "autorizado", "o", "parcelamento", "dos", "débitos", "decorrentes", "de", "contribuições", "previdenciárias", "dos", "consórcios", "públicos", "intermunicipais", "com", "o", "regime", "geral", "de", "previdência", "social", "até", "31", "de", "agosto", "de", "2025", "ainda", "que", "em", "fase", "de", "execução", "fiscal", "ajuizada", "inclusive", "os", "decorrentes", "do", "descumprimento", "de", "obrigações", "acessórias", "e", "os", "que", "tenham", "sido", "objeto", "de", "parcelamento", "anterior", "não", "integralmente", "quitado", "no", "prazo", "máximo", "de", "300", "trezentas", "prestações", "mensais"]
+def i_adct116A : Nat := 3314
+/-- ADCT:art117:caput -/
+def p_adct117 : List String := ["a", "formalização", "dos", "parcelamentos", "de", "que", "tratam", "os", "arts", "115", "116", "e", "116-a", "deste", "ato", "das", "disposições", "constitucionais", "transitórias", "deverá", "ocorrer", "até", "31", "de", "agosto", "de", "2026", "e", "ficará", "condicionada", "à", "autorização", "de", "vinculação", "do", "fundo", "de", "participação", "dos", "municípios", "para", "fins", "de", "pagamento", "das", "prestações", "acordadas", "nos", "termos", "de", "parcelamento", "observada", "a", "seguinte", "ordem", "de", "preferência"]
+def i_adct117 : Nat := 3316
+/-- ADCT:art123:caput -/
+def p_adct123 : List String := ["todos", "os", "termos", "de", "credenciamentos", "contratos", "aditivos", "e", "outras", "formas", "de", "ajuste", "de", "permissão", "lotérica", "em", "vigor", "indistintamente", "na", "data", "de", "publicação", "deste", "dispositivo", "destinados", "a", "viabilizar", "a", "venda", "de", "serviços", "lotéricos", "disciplinados", "em", "lei", "ou", "em", "outros", "instrumentos", "de", "alcance", "específico", "terão", "assegurado", "prazo", "de", "vigência", "adicional", "contado", "do", "término", "do", "prazo", "do", "instrumento", "vigente", "independentemente", "da", "data", "de", "seu", "termo", "inicial"]
+def i_adct123 : Nat := 3336
+/-- CF:art159:incI:alia -/
+def p_cf159_I_a : List String := ["vinte", "e", "um", "inteiros", "e", "cinco", "décimos", "por", "cento", "ao", "fundo", "de", "participação", "dos", "estados", "e", "do", "distrito", "federal"]
+def i_cf159_I_a : Nat := 1942
+/-- CF:art159:incI:alib -/
+def p_cf159_I_b : List String := ["vinte", "e", "dois", "inteiros", "e", "cinco", "décimos", "por", "cento", "ao", "fundo", "de", "participação", "dos", "municípios"]
+def i_cf159_I_b : Nat := 1943
+/-- CF:art135:caput -/
+def p_cf135 : List String := ["os", "servidores", "integrantes", "das", "carreiras", "disciplinadas", "nas", "seções", "ii", "e", "iii", "deste", "capítulo", "serão", "remunerados", "na", "forma", "do", "art", "39", "4º"]
+def i_cf135 : Nat := 1495
+
+/-- Dispositivos do art. 123 do ADCT: ['ADCT:art123:caput']. -/
+def dispositivosADCT123 : List Nat := [3336]
+
+/-- Títulos vigentes das Seções do Capítulo IV do Título IV (Das Funções Essenciais à Justiça). -/
+def secoesFuncoesEssenciais : List (Nat × List String) := [(1, ["do", "ministério", "público"]), (2, ["da", "advocacia", "pública"]), (3, ["da", "advocacia"]), (4, ["da", "defensoria", "pública"])]
+/-- Títulos em 1998, quando a EC 19 deu ao art. 135 a redação atual. O da Seção II é da própria EC 19;
+    o da Seção III foi trocado pela EC 80/2014 e aparece riscado no HTML do Planalto. A Seção IV não existia. -/
+def secoesFuncoesEssenciais1998 : List (Nat × List String) := [(1, ["do", "ministério", "público"]), (2, ["da", "advocacia", "pública"]), (3, ["da", "advocacia", "e", "da", "defensoria", "pública"])]
+
 /-- Contagens de referência, calculadas pelo pipeline em Python, para o Lean reconferir. -/
 def esperadoVigentes : Nat := 3383
 
