@@ -132,7 +132,7 @@ EXTERNAL = re.compile(
     re.I,
 )
 TO_CF = re.compile(r"^\s*,?\s*(?:desta\s+Constitui[çc][ãa]o|da\s+Constitui[çc][ãa]o(?:\s+Federal)?(?!\s+(?:de|anterior)))", re.I)
-TO_ADCT = re.compile(r"^\s*,?\s*(?:deste\s+Ato|do\s+Ato\s+das\s+Disposi)", re.I)
+TO_ADCT = re.compile(r"^\s*,?\s*(?:(?:ambos|ambas|todos|todas)\s+)?(?:deste\s+Ato|do\s+Ato\s+das\s+Disposi)", re.I)
 HIST = re.compile(r"reda[çc][ãa]o\s+(?:anterior|original|vigente|dada)|vigente\s+(?:à|a|na)|antes\s+d[aeo]|revogad|anterior(?:mente)?\s+[àa]|até\s+a\s+(?:data|promulga)", re.I)
 
 

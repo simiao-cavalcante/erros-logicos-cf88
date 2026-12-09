@@ -1,0 +1,5 @@
+name = "CF88"
+defaultTargets = ["CF88"]
+
+[[lean_lib]]
+name = "CF88"

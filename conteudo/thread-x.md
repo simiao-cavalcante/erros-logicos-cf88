@@ -6,11 +6,12 @@ Resultado: 78 defeitos de texto na CF e no ADCT. Oito mudam o efeito da norma, e
 2)
 O que fiz, sem exagero:
 
-– scripts conferem estrutura, 1.025 remissões internas e 339 numerais por extenso
+– scripts conferem estrutura, 1.025 remissões e 339 numerais
+– o Lean reconfere essa parte, pelo kernel
 – IA (Claude) lê o texto atrás de conflitos de sentido
-– cada achado grave é conferido na emenda publicada
+– cada erro grave é conferido na emenda publicada
 
-Não é prova formal. E isso importa (ver 9).
+O que o Lean prova e o que não prova: ver 9.
 
 3)
 O erro mais recente tem seis dias.
@@ -45,15 +46,15 @@ O padrão mais comum: 44 vezes uma emenda acrescentou inciso no fim de uma lista
 É lapso pequeno, mas revela a causa de quase tudo: a emenda altera um ponto e não olha o entorno.
 
 9)
-Sobre método: o estudo americano que inspirou isto foi criticado porque a parte "formal" (Lean) só checa estrutura e quem achou as contradições foi o LLM.
+O estudo americano foi criticado porque o Lean só guardava o texto como string e quem achava as contradições era o LLM.
 
-Crítica justa. Dos meus 8 erros graves, 3 vêm de script e 5 de leitura por IA, todos conferidos no texto oficial.
+Aqui o Lean prova a estrutura e as faixas numéricas que transcrevi à mão. Dos 8 erros graves, 4 têm prova em Lean; 4 vêm só da leitura por IA.
 
 10)
 Relatório interativo, com mapa dos artigos e todos os achados:
 https://simiao-cavalcante.github.io/erros-logicos-cf88/
 
-Código, dados e método (open source):
+Código, dados e provas em Lean (open source):
 https://github.com/simiao-cavalcante/erros-logicos-cf88
 
 Achou erro no meu levantamento? Abra uma issue no repositório.

@@ -194,6 +194,17 @@ def main():
                     units[keep]["notas"] = units[i]["notas"] + units[keep]["notas"]
                     drop.add(i)
     units = [u for i, u in enumerate(units) if i not in drop]
+    # revoked stub of a superseded old version that the HTML leaves outside <strike> and the parser
+    # hangs on the last open unit: an inciso/alínea with no text, whose sibling list has no first item
+    # (e.g. the "III" of the old parágrafo único of art. 115, revoked by EC 24/1999, attached to art. 114 § 3º)
+    sib = _dd(list)
+    for u in units:
+        if u["tipo"] in ("inc", "ali"):
+            sib[u["id"].rsplit(":", 1)[0]].append(u)
+    first = {"inc": "incI", "ali": "alia"}
+    stray = {id(u) for l in sib.values() if not any(x["rotulo"] == first[x["tipo"]] for x in l)
+             for u in l if u["revogado"] and not u["texto"].strip(" .;:-")}
+    units = [u for u in units if id(u) not in stray]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(units, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "data" / "headers.json").write_text(json.dumps(headers, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -16089,19 +16089,6 @@
   "seq": 1363
  },
  {
-  "id": "CF:art114:par3:incIII",
-  "parte": "CF",
-  "art": "114",
-  "tipo": "inc",
-  "rotulo": "incIII",
-  "texto": "",
-  "notas": [
-   "(Revogado pela Emenda Constitucional nº 24, de 1999)"
-  ],
-  "revogado": true,
-  "seq": 1364
- },
- {
   "id": "CF:art115:caput",
   "parte": "CF",
   "art": "115",

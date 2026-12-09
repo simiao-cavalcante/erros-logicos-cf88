@@ -458,6 +458,15 @@
   "metodo": "script"
  },
  {
+  "classe": "remissao",
+  "sub": "revogado",
+  "id": "ADCT:art121:parunico",
+  "alvo": "ADCT:art107:caput",
+  "msg": "Remissão a ADCT:art107:caput (revogado) — «…art. 107, que não serão computadas nos limites previstos no art. 107, ambos deste Ato das Disposições Consti…»",
+  "origem_redacao": "EC 126",
+  "metodo": "script"
+ },
+ {
   "classe": "valores",
   "sub": "faixas_sobrepostas",
   "id": "CF:art29:incIV:alio",

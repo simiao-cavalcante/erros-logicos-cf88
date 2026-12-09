@@ -6,15 +6,17 @@ Auditoria automatizada do texto vigente da Constituição Federal de 1988 e do A
 
 O ponto de partida é o estudo [*Formally detecting logical errors in US law*](https://lexifina.com/blog/logical-errors-in-us-law), da Lexifina, que afirma ter encontrado 2.365 erros lógicos no US Code e no Code of Federal Regulations.
 
-**Este projeto não usa prova formal.** Seguimos a crítica de que as “formalizações” em Lean desse tipo guardam o texto como strings e só provam checagens estruturais, enquanto as contradições são achadas por modelos de linguagem. Aqui cada camada é declarada pelo que é:
+**O que é prova formal aqui, e o que não é.** O estudo da Lexifina foi criticado porque suas “formalizações” em Lean guardam o texto da lei como strings, só provam checagens estruturais, e as contradições são achadas por modelos de linguagem. A crítica é justa, e este projeto declara cada camada pelo que ela é:
 
 | Camada | Como é feita | O que pode afirmar |
 |---|---|---|
-| Estrutura, remissões, numerais, pontuação | scripts determinísticos | resultado reproduzível: o alvo existe ou não, o numeral bate ou não |
-| Conflitos de sentido (valores, regras, definições) | leitura por modelo de linguagem (Claude), em duas passadas | candidatos; cada um foi conferido literalmente no texto oficial |
+| Estrutura, remissões, numeração, numerais | scripts em Python, **reconferidos em Lean** pelo kernel ([`lean/`](lean)) | o texto, *tal como extraído*, satisfaz a propriedade; o Lean não lê o HTML |
+| Faixas numéricas (arts. 14, § 8º, 29, IV, e 29-A) | **transcritas à mão** para proposições em Lean | dada a tradução, sobreposição e lacuna estão provadas |
+| Pontuação das listas | scripts em Python | resultado reproduzível |
+| Demais conflitos de sentido | leitura por modelo de linguagem (Claude), em duas passadas | candidatos; cada um conferido literalmente no texto oficial |
 | Erros graves | conferência no texto publicado da emenda de origem | o trecho existe como citado |
 
-Dos oito erros graves, três vêm dos scripts (remissões a dispositivo revogado) e cinco da leitura por modelo. Nenhum achado foi validado por revisão jurídica independente; contestações são bem-vindas nas *issues*.
+Dos oito erros graves, três vêm dos scripts (remissões a dispositivo revogado, os três também provados em Lean), um é a lacuna do art. 14, § 8º (provada em Lean a partir da transcrição) e quatro vêm só da leitura por modelo. Nenhum achado foi validado por revisão jurídica independente; contestações são bem-vindas nas *issues*.
 
 ## Resultado
 
@@ -23,7 +25,7 @@ Texto analisado: compilação do Planalto em 9 de dezembro de 2026, com 3.383 di
 | Verificação | Resultado |
 |---|---|
 | Numeração (LC 95/1998) | nenhuma duplicata nem salto real |
-| Remissões internas conferidas | 1.025, das quais 1.015 apontam para dispositivo vigente |
+| Remissões internas conferidas | 1.025, das quais 1.014 apontam para dispositivo vigente |
 | Pares numeral × extenso | 339, todos corretos |
 | Achados confirmados | **78**, sendo **8 erros graves** e 70 lapsos |
 
@@ -73,6 +75,31 @@ HTML do Planalto ──► parse_cf.py ──► data/cf88.json (árvore de disp
 3. **Leitura semântica (modelo de linguagem).** O texto foi dividido em sete blocos (`data/chunks/`), lidos em paralelo por instâncias do Claude instruídas a procurar valores, regras e definições conflitantes. Os candidatos brutos estão em `data/sem/`. Uma segunda passada, também feita por modelo, releu cada candidato contra o texto e descartou os fracos: de cerca de 50, ficaram 24 (`data/sem_verified.json`). Essa camada não é determinística nem formal.
 4. **Conferência.** Os achados graves foram checados no texto publicado da emenda de origem (`raw/emc/`), para separar erro da emenda de erro da compilação.
 
+## Verificação em Lean
+
+A pasta [`lean/`](lean) é um projeto Lean 4 que o GitHub compila a cada alteração ([Actions](../../actions)). Se uma prova falhar, a compilação falha.
+
+- **`CF88/Dados.lean`** é gerado por `src/gen_lean.py` a partir de `data/cf88.json` e `data/refs.json`: os 3.460 dispositivos (com a máscara de vigência), as 1.025 remissões, os 614 grupos de numeração e os 186 pares numeral × extenso. A Action regenera o arquivo e falha se ele divergir dos JSON.
+- **`CF88/Estrutura.lean`** prova, por `decide +kernel` (o kernel do Lean faz a conta, sem `native_decide`):
+  - 3.383 dispositivos vigentes;
+  - as 1.014 remissões válidas apontam para dispositivo existente e vigente, e as 5 “a revogado” para dispositivo revogado;
+  - ADCT, arts. 107-A, § 6º, e 121, parágrafo único: as remissões ao art. 107 do ADCT apontam para dispositivo revogado;
+  - art. 144-A, § 5º: a faixa “I a VI” contém o inciso III, revogado, e exclui o VII, vigente;
+  - os 614 grupos de artigos, parágrafos, incisos e alíneas seguem a numeração da LC 95/1998;
+  - os 186 numerais por extenso conferem, lidos por um leitor de números em português escrito em Lean.
+- **`CF88/Faixas.lean`** traduz à mão dispositivos com faixas numéricas e prova, com `omega`:
+  - art. 14, § 8º: exatamente dez anos de serviço é o único caso sem regra;
+  - art. 29-A: 100.000 habitantes cabe nos incisos I e II; 8.000.001 não cabe em nenhum, e é a única população sem faixa;
+  - art. 29, IV: 1.350.000 habitantes cabe nas alíneas “n” e “o”, único ponto comum; as 24 alíneas cobrem todas as populações.
+
+Os teoremas dependem só dos axiomas padrão do Lean (`propext`, `Quot.sound`, `Classical.choice`). Testes de mutação (alterar um numeral, abrir um salto na numeração, trocar o alvo de uma remissão, revogar o inciso VII do art. 144) quebram, cada um, o teorema correspondente.
+
+**Limite.** O Lean garante a conta, não a extração nem a tradução. Se o parser leu errado o HTML, ou se a transcrição de uma faixa estiver errada, a prova vale para o dado errado. Os conflitos de sentido que não são numéricos continuam fora do Lean.
+
+```bash
+cd lean && lake build   # requer elan (https://github.com/leanprover/elan)
+```
+
 ## Reproduzir
 
 Requer Python 3.10+.
@@ -82,7 +109,7 @@ pip install -r requirements.txt
 ./run.sh
 ```
 
-`run.sh` baixa o texto do Planalto se `raw/cf88.htm` não existir, roda todas as etapas determinísticas e gera `docs/index.html`. A leitura semântica não é refeita pelo script: ela entra pelo arquivo `data/sem_verified.json`, revisado manualmente.
+`run.sh` baixa o texto do Planalto se `raw/cf88.htm` não existir, roda todas as etapas determinísticas, gera `docs/index.html`, regenera os dados em Lean e, se o `lake` estiver instalado, compila as provas. A leitura semântica não é refeita pelo script: ela entra pelo arquivo `data/sem_verified.json`, revisado manualmente.
 
 ## Estrutura
 
@@ -92,6 +119,7 @@ raw/        HTML do Planalto (Constituição e emendas consultadas)
 data/       árvore de dispositivos, remissões, achados e candidatos da leitura
 report/     modelo da página (template.html) e imagem
 docs/       site publicado no GitHub Pages
+lean/       provas em Lean 4 (dados gerados + teoremas)
 ```
 
 ## Limites
@@ -110,4 +138,4 @@ Contribuições são bem-vindas: abra uma *issue* para apontar um falso positivo
 
 ## Licença
 
-Código sob licença [MIT](LICENSE). Os textos normativos em `raw/` são atos oficiais e não são protegidos por direitos autorais (Lei 9.610/1998, art. 8º, IV).
+Código e provas sob licença [MIT](LICENSE). Os textos normativos em `raw/` são atos oficiais e não são protegidos por direitos autorais (Lei 9.610/1998, art. 8º, IV).

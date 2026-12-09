@@ -11854,7 +11854,7 @@
  {
   "src": "ADCT:art92-B:caput",
   "parte_alvo": "ADCT",
-  "explicito": false,
+  "explicito": true,
   "ref": {
    "art": "126",
    "par": null,
@@ -11869,7 +11869,7 @@
  {
   "src": "ADCT:art92-B:caput",
   "parte_alvo": "ADCT",
-  "explicito": false,
+  "explicito": true,
   "ref": {
    "art": "126",
    "par": null,
@@ -11884,7 +11884,7 @@
  {
   "src": "ADCT:art92-B:caput",
   "parte_alvo": "ADCT",
-  "explicito": false,
+  "explicito": true,
   "ref": {
    "art": "127",
    "par": null,
@@ -11899,7 +11899,7 @@
  {
   "src": "ADCT:art92-B:caput",
   "parte_alvo": "ADCT",
-  "explicito": false,
+  "explicito": true,
   "ref": {
    "art": "128",
    "par": null,
@@ -11914,7 +11914,7 @@
  {
   "src": "ADCT:art92-B:caput",
   "parte_alvo": "ADCT",
-  "explicito": false,
+  "explicito": true,
   "ref": {
    "art": "129",
    "par": null,
@@ -13631,8 +13631,8 @@
  },
  {
   "src": "ADCT:art121:parunico",
-  "parte_alvo": "CF",
-  "explicito": false,
+  "parte_alvo": "ADCT",
+  "explicito": true,
   "ref": {
    "art": "107",
    "par": null,
@@ -13640,8 +13640,8 @@
    "ali": null,
    "rng": null
   },
-  "status": "ok",
-  "alvo": "CF:art107:caput",
+  "status": "revogado",
+  "alvo": "ADCT:art107:caput",
   "ctx": "art. 107, que não serão computadas nos limites previstos no art. 107, ambos deste Ato das Disposições Consti"
  },
  {

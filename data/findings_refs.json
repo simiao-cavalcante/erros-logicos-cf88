@@ -68,5 +68,12 @@
   "id": "ADCT:art121:parunico",
   "alvo": "ADCT:art107:par6-B",
   "msg": "Remissão a ADCT:art107:par6-B (inexistente_sub) — «…ização de despesas de investimento de que trata o § 6º-B do art. 107, que não serão computadas nos limites p…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "revogado",
+  "id": "ADCT:art121:parunico",
+  "alvo": "ADCT:art107:caput",
+  "msg": "Remissão a ADCT:art107:caput (revogado) — «…art. 107, que não serão computadas nos limites previstos no art. 107, ambos deste Ato das Disposições Consti…»"
  }
 ]
