@@ -1,0 +1,9 @@
+# Textos oficiais baixados do Planalto: dados, não código do projeto
+raw/** linguist-vendored
+# Saídas geradas pelo pipeline
+data/** linguist-generated
+docs/** linguist-generated
+report/index.html linguist-generated
+lean/CF88/Dados.lean linguist-generated
+# Lean 4 (não Lean 3)
+*.lean linguist-language=Lean4
