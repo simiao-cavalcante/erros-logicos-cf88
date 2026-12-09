@@ -1,0 +1,72 @@
+[
+ {
+  "classe": "remissao",
+  "sub": "revogado_contexto_historico",
+  "id": "CF:art40:par4-B",
+  "alvo": "CF:art144:incIII",
+  "msg": "Remissão a CF:art144:incIII (revogado) — «…so XIII do caput do art. 52 e os incisos I a IV do caput do art. 144.…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "revogado",
+  "id": "CF:art144-A:par5",
+  "alvo": "CF:art144:incIII",
+  "msg": "Remissão a CF:art144:incIII (revogado) — «…segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição , devem prevenir e re…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "revogado",
+  "id": "ADCT:art10:par3",
+  "alvo": "CF:art233:caput",
+  "msg": "Remissão a CF:art233:caput (revogado) — «… obrigações trabalhistas pelo empregador rural, na forma do art. 233, após a promulgação da Constituição, se…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "inexistente_art",
+  "id": "ADCT:art34:par6",
+  "alvo": "ADCT:art155:incI:alia",
+  "msg": "Remissão a ADCT:art155:incI:alia (inexistente_art) — «… 150, III, \"b\", não se aplica aos impostos de que tratam os arts. 155, I, \"a\" e \"b\", e 156, II e III, que podem ser cobrado…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "inexistente_art",
+  "id": "ADCT:art34:par6",
+  "alvo": "ADCT:art155:incI:alib",
+  "msg": "Remissão a ADCT:art155:incI:alib (inexistente_art) — «… 150, III, \"b\", não se aplica aos impostos de que tratam os arts. 155, I, \"a\" e \"b\", e 156, II e III, que podem ser cobrado…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "inexistente_art",
+  "id": "ADCT:art34:par8",
+  "alvo": "ADCT:art155:incI:alib",
+  "msg": "Remissão a ADCT:art155:incI:alib (inexistente_art) — «…lementar necessária à instituição do imposto de que trata o art. 155, I, \"b\", os Estados e o Distrito Federal, media…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "inexistente_sub",
+  "id": "ADCT:art71:caput",
+  "alvo": "ADCT:art60:par3",
+  "msg": "Remissão a ADCT:art60:par3 (inexistente_sub) — «…cluindo a complementação de recursos de que trata o § 3º do art. 60 do Ato das Disposições Constitucionais T…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "revogado",
+  "id": "ADCT:art107-A:par6",
+  "alvo": "ADCT:art107:caput",
+  "msg": "Remissão a ADCT:art107:caput (revogado) — «…Não se incluem nos limites estabelecidos no art. 107 deste Ato das Disposições Constitucionai…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "inexistente_sub",
+  "id": "ADCT:art120:parunico:incI:alib",
+  "alvo": "ADCT:art107:incI",
+  "msg": "Remissão a ADCT:art107:incI (inexistente_sub) — «…spesas primárias, conforme disposto no inciso I do caput do art. 107 do Ato das Disposições Constitucionais T…»"
+ },
+ {
+  "classe": "remissao",
+  "sub": "inexistente_sub",
+  "id": "ADCT:art121:parunico",
+  "alvo": "ADCT:art107:par6-B",
+  "msg": "Remissão a ADCT:art107:par6-B (inexistente_sub) — «…ização de despesas de investimento de que trata o § 6º-B do art. 107, que não serão computadas nos limites p…»"
+ }
+]

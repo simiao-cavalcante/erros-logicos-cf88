@@ -1,0 +1,149 @@
+[
+ {
+  "categoria": "regras_conflitantes",
+  "ids": [
+   "ADCT:art97:caput",
+   "ADCT:art97:par1:incII",
+   "ADCT:art97:par16"
+  ],
+  "trechos": [
+   "exceto em seus §§ 2º, 3º, 9º, 10, 11, 12, 13 e 14",
+   "acrescido do índice oficial de remuneração básica da caderneta de poupança",
+   "será feita pela variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA)"
+  ],
+  "explicacao": "O caput do art. 97 mantém aplicável o § 12 do art. 100 da CF (atualização pela poupança, ainda na redação da EC 62) e o § 1º, II calcula o saldo pela poupança, mas o § 16 (EC 136) manda atualizar os mesmos requisitórios pelo IPCA desde 1º/8/2025, sem ajustar o caput, o § 1º, II nem o § 12 do art. 100. Quem aplicar o regime especial recebe comandos incompatíveis sobre o índice de correção.",
+  "gravidade": "forte",
+  "confianca": "media"
+ },
+ {
+  "categoria": "regras_conflitantes",
+  "ids": [
+   "ADCT:art117:caput",
+   "ADCT:art115:caput",
+   "ADCT:art116-A:caput"
+  ],
+  "trechos": [
+   "ficará condicionada à autorização de vinculação do Fundo de Participação dos Municípios",
+   "dos Estados, do Distrito Federal e dos Municípios, incluídas suas autarquias e fundações"
+  ],
+  "explicacao": "A EC 136 estendeu o parcelamento do art. 115 aos Estados e ao DF (e criou o art. 116-A para consórcios), mas o art. 117 continua condicionando a formalização de todos os parcelamentos (arts. 115, 116 e 116-A) à vinculação do FPM, que só existe para Municípios. Para Estados, DF e consórcios a condição é inexequível e a ordem de preferência dos incisos não lhes serve.",
+  "gravidade": "forte",
+  "confianca": "media"
+ },
+ {
+  "categoria": "regras_conflitantes",
+  "ids": [
+   "ADCT:art97:par1:incII",
+   "ADCT:art97:par2"
+  ],
+  "trechos": [
+   "corresponderá, anualmente, ao saldo total dos precatórios devidos",
+   "mantido fixo até o final do prazo a que se refere o § 14 deste artigo"
+  ],
+  "explicacao": "Na opção do § 1º, II o percentual depositado é recalculado anualmente (saldo atualizado menos amortizações dividido pelos anos restantes), enquanto o § 2º, que vale para todo o regime especial, manda calcular o percentual na opção e mantê-lo fixo até o fim do prazo. Os dois comandos não podem ser aplicados simultaneamente à opção do inciso II.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "regras_conflitantes",
+  "ids": [
+   "ADCT:art101:caput",
+   "ADCT:art101:par6"
+  ],
+  "trechos": [
+   "em percentual suficiente para a quitação de seus débitos",
+   "Aplica-se ao regime de pagamento de precatórios descrito no caput deste artigo o disposto nos §§ 23 a 30 do art. 100 da Constituição Federal."
+  ],
+  "explicacao": "O caput do art. 101 exige depósito em percentual suficiente para quitar os débitos até 31/12/2029 e nunca inferior ao já praticado, ao passo que o § 6º (EC 136) submete o mesmo regime aos tetos de pagamento (1% a 5% da RCL) do § 23 do art. 100 da CF. O texto não diz qual prevalece quando o teto não bastar para quitar até 2029 (o § 28 do art. 100 só faculta exceder o limite).",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "remissao_semantica",
+  "ids": [
+   "ADCT:art97:par6"
+  ],
+  "trechos": [
+   "respeitadas as preferências definidas no § 1º, para os requisitórios do mesmo ano e no § 2º do art. 100"
+  ],
+  "explicacao": "Dentro do art. 97, o § 1º trata da opção entre depósito e prazo de 15 anos e não define preferência alguma; a remissão pretendida é ao § 1º do art. 100 da CF (créditos alimentares), mas o texto omite 'do art. 100' na primeira referência, o que leva a dispositivo de outro assunto.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "remissao_semantica",
+  "ids": [
+   "ADCT:art116-A:parunico",
+   "ADCT:art116:par3"
+  ],
+  "trechos": [
+   "o disposto nos §§ 2º , 3º , 4º , 5º e 6º do art. 116"
+  ],
+  "explicacao": "O parágrafo único do art. 116-A aplica aos consórcios públicos o § 3º do art. 116, cujos incisos II a V condicionam os juros reais à quitação antecipada por 'Municípios'; o consórcio não é Município, de modo que as faixas de juros ficam sem destinatário claro. O § 4º e o § 5º também falam em 'Municípios'. Falta adaptação do texto remetido.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "texto",
+  "ids": [
+   "ADCT:art120:parunico"
+  ],
+  "trechos": [
+   "Para enfretamento ou mitigação"
+  ],
+  "explicacao": "Erro de grafia: 'enfretamento' em vez de 'enfrentamento' (verbo enfrentar).",
+  "gravidade": "lapso",
+  "confianca": "media"
+ },
+ {
+  "categoria": "texto",
+  "ids": [
+   "ADCT:art132:par1"
+  ],
+  "trechos": [
+   "seja observada a mesma a razão entre"
+  ],
+  "explicacao": "Artigo 'a' sobrando em 'a mesma a razão': o texto correto seria 'a mesma razão'.",
+  "gravidade": "lapso",
+  "confianca": "media"
+ },
+ {
+  "categoria": "valores_conflitantes",
+  "ids": [
+   "ADCT:art122:caput",
+   "ADCT:art137:caput"
+  ],
+  "trechos": [
+   "poderão ser executadas pelos entes federativos até 31 de dezembro de 2023",
+   "poderão ser aplicados, até 31 de dezembro de 2024"
+  ],
+  "explicacao": "Os recursos transferidos pelo FNS e FNAS aos fundos subnacionais para a Covid-19 podem ser executados até 31/12/2023 (art. 122), mas o art. 137 (EC 132) permite aplicar os saldos financeiros dessas mesmas transferências até 31/12/2024, sem alterar nem ressalvar o art. 122; os prazos sobre o mesmo objeto divergem.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "texto",
+  "ids": [
+   "ADCT:art123:caput"
+  ],
+  "trechos": [
+   "terão assegurado prazo de vigência adicional, contado do término do prazo do instrumento vigente"
+  ],
+  "explicacao": "O dispositivo assegura 'prazo de vigência adicional' sem indicar a sua duração, de modo que a regra não tem conteúdo determinável; possível omissão do numeral (ou lacuna de compilação).",
+  "gravidade": "forte",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "texto",
+  "ids": [
+   "ADCT:art134:par2",
+   "ADCT:art134:caput"
+  ],
+  "trechos": [
+   "também aos créditos reconhecidos após o prazo previsto no caput"
+  ],
+  "explicacao": "O caput do art. 134 não fixa prazo algum: apenas se refere aos saldos credores 'existentes ao final de 2032'. A remissão a 'prazo previsto no caput' deveria ser a esse marco temporal (31/12/2032).",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ }
+]

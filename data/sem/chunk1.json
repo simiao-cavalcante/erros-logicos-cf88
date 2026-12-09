@@ -1,0 +1,141 @@
+[
+ {
+  "categoria": "texto",
+  "ids": [
+   "art29:incIV:alio",
+   "art29:incIV:alin"
+  ],
+  "trechos": [
+   "37 (trinta e sete) Vereadores, nos Municípios de 1.350.000",
+   "e de até 1.350.000 (um milhão e trezentos e cinquenta mil) habitantes"
+  ],
+  "explicacao": "A alínea o) omite 'mais de' antes de 1.350.000, ao contrário de todas as demais faixas. Com isso, o Município de exatamente 1.350.000 habitantes cai simultaneamente na alínea n) (até 1.350.000: 35 Vereadores) e na o) (de 1.350.000: 37 Vereadores).",
+  "gravidade": "lapso",
+  "confianca": "alta"
+ },
+ {
+  "categoria": "remissao_semantica",
+  "ids": [
+   "art29:incXIV",
+   "art28:par1"
+  ],
+  "trechos": [
+   "nos termos do art. 28, parágrafo único"
+  ],
+  "explicacao": "O art. 28 não tem mais parágrafo único (a EC 19 o transformou em § 1º e acrescentou o § 2º, sobre subsídios). A regra de perda do mandato por assumir outro cargo está no § 1º; a remissão ficou desatualizada.",
+  "gravidade": "lapso",
+  "confianca": "media"
+ },
+ {
+  "categoria": "valores_conflitantes",
+  "ids": [
+   "art29-A:incI",
+   "art29-A:incII"
+  ],
+  "trechos": [
+   "7% (sete por cento) para Municípios com população de até 100.000 (cem mil) habitantes",
+   "6% (seis por cento) para Municípios com população entre 100.000 (cem mil) e 300.000 (trezentos mil) habitantes"
+  ],
+  "explicacao": "Município com exatamente 100.000 habitantes se enquadra nos dois incisos, com limites diferentes (7% e 6%). Os demais incisos usam o corte 'x' / 'x+1' (300.001, 500.001...) e este não.",
+  "gravidade": "lapso",
+  "confianca": "media"
+ },
+ {
+  "categoria": "texto",
+  "ids": [
+   "art29-A:incVI",
+   "art29-A:incV"
+  ],
+  "trechos": [
+   "3,5% (três inteiros e cinco décimos por cento) para Municípios com população acima de 8.000.001 (oito milhões e um) habitantes",
+   "4% (quatro por cento) para Municípios com população entre 3.000.001 (três milhões e um) e 8.000.000 (oito milhões) de habitantes"
+  ],
+  "explicacao": "O inciso VI diz 'acima de 8.000.001', e o inciso V termina em 8.000.000. O Município com exatamente 8.000.001 habitantes não se enquadra em nenhum inciso. O corte correto seria 'acima de 8.000.000' ou 'a partir de 8.000.001'.",
+  "gravidade": "lapso",
+  "confianca": "media"
+ },
+ {
+  "categoria": "valores_conflitantes",
+  "ids": [
+   "art34:incV:alia",
+   "art35:incI"
+  ],
+  "trechos": [
+   "suspender o pagamento da dívida fundada por mais de dois anos consecutivos",
+   "deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada"
+  ],
+  "explicacao": "Para a mesma hipótese de inadimplência da dívida fundada, o art. 34 exige 'mais de dois anos consecutivos' e o art. 35 exige 'dois anos consecutivos'. Os limiares divergem e a intervenção federal e a estadual não ocorrem no mesmo momento.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "regras_conflitantes",
+  "ids": [
+   "art22:incXXI",
+   "art24:incXIX"
+  ],
+  "trechos": [
+   "normas gerais de organização, efetivos, material bélico, garantias, convocação, mobilização, inatividades e pensões das polícias militares e dos corpos de bombeiros militares",
+   "organização, competências, integração com os demais órgãos de segurança pública, parâmetros básicos de formação e treinamento continuado, garantias, direitos e deveres das polícias e das guardas municipais"
+  ],
+  "explicacao": "O art. 22, XXI dá à União competência privativa sobre normas gerais de organização e garantias das polícias militares. O art. 24, XIX, de forma genérica ('das polícias'), submete organização, garantias, direitos e deveres das polícias à competência concorrente, o que alcança as polícias militares. Não há ressalva que compatibilize as duas.",
+  "gravidade": "forte",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "texto",
+  "ids": [
+   "art14:par8:incI",
+   "art14:par8:incII"
+  ],
+  "trechos": [
+   "se contar menos de dez anos de serviço, deverá afastar-se da atividade",
+   "se contar mais de dez anos de serviço, será agregado pela autoridade superior"
+  ],
+  "explicacao": "O militar com exatamente dez anos de serviço não se enquadra em nenhum dos dois incisos (menos de dez / mais de dez), e a regra de elegibilidade fica sem previsão para ele.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "definicao_conflitante",
+  "ids": [
+   "art20:incIV",
+   "art26:incII"
+  ],
+  "trechos": [
+   "excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal, e as referidas no art. 26, II",
+   "excluídas aquelas sob domínio da União, Municípios ou terceiros"
+  ],
+  "explicacao": "O art. 20, IV tira do domínio da União as áreas 'referidas no art. 26, II', e o art. 26, II define as áreas dos Estados como as que estejam no seu domínio, excluídas as 'sob domínio da União'. Cada dispositivo define o domínio por referência ao outro, sem critério autônomo (definição circular).",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "texto",
+  "ids": [
+   "art23:incXIV",
+   "art23:incXV"
+  ],
+  "trechos": [
+   "instituir os respectivos conselhos de segurança pública e defesa social",
+   "ouvidos os conselhos de segurança pública"
+  ],
+  "explicacao": "O inciso XIV institui os 'conselhos de segurança pública e defesa social', e o XV manda ouvir os 'conselhos de segurança pública'. A denominação do órgão não coincide entre incisos consecutivos, e não se sabe se são o mesmo conselho.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ },
+ {
+  "categoria": "regras_conflitantes",
+  "ids": [
+   "art37:incXVI:alia",
+   "art37:incXVI:alib"
+  ],
+  "trechos": [
+   "a) a de dois cargos de professor;",
+   "b) a de um cargo de professor com outro de qualquer natureza;"
+  ],
+  "explicacao": "Depois da redação da EC 138 para a alínea b), que permite um cargo de professor com outro 'de qualquer natureza', a alínea a) (dois cargos de professor) passou a estar contida na b). A alínea a) ficou redundante, sem função normativa própria.",
+  "gravidade": "lapso",
+  "confianca": "baixa"
+ }
+]

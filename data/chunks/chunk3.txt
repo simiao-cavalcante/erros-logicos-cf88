@@ -1,0 +1,552 @@
+<CF:art101:caput> Art. 101 O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada. [EC 122]
+  <CF:art101:parunico> Parágrafo único Os Ministros do Supremo Tribunal Federal serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal.
+<CF:art102:caput> Art. 102 Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe:
+    <CF:art102:incI> I - processar e julgar, originariamente:
+      <CF:art102:incI:alia> a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal; [EC 3]
+      <CF:art102:incI:alib> b) nas infrações penais comuns, o Presidente da República, o Vice-Presidente, os membros do Congresso Nacional, seus próprios Ministros e o Procurador-Geral da República;
+      <CF:art102:incI:alic> c) nas infrações penais comuns e nos crimes de responsabilidade, os Ministros de Estado e os Comandantes da Marinha, do Exército e da Aeronáutica, ressalvado o disposto no art. 52, I, os membros dos Tribunais Superiores, os do Tribunal de Contas da União e os chefes de missão diplomática de caráter permanente; [EC 23]
+      <CF:art102:incI:alid> d) o habeas corpus , sendo paciente qualquer das pessoas referidas nas alíneas anteriores; o mandado de segurança e o habeas data contra atos do Presidente da República, das Mesas da Câmara dos Deputados e do Senado Federal, do Tribunal de Contas da União, do Procurador-Geral da República e do próprio Supremo Tribunal Federal;
+      <CF:art102:incI:alie> e) o litígio entre Estado estrangeiro ou organismo internacional e a União, o Estado, o Distrito Federal ou o Território;
+      <CF:art102:incI:alif> f) as causas e os conflitos entre a União e os Estados, a União e o Distrito Federal, ou entre uns e outros, inclusive as respectivas entidades da administração indireta;
+      <CF:art102:incI:alig> g) a extradição solicitada por Estado estrangeiro;
+      <CF:art102:incI:alii> i) o habeas corpus , quando o coator for Tribunal Superior ou quando o coator ou o paciente for autoridade ou funcionário cujos atos estejam sujeitos diretamente à jurisdição do Supremo Tribunal Federal, ou se trate de crime sujeito à mesma jurisdição em uma única instância; [EC 22]
+      <CF:art102:incI:alij> j) a revisão criminal e a ação rescisória de seus julgados;
+      <CF:art102:incI:alil> l) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;
+      <CF:art102:incI:alim> m) a execução de sentença nas causas de sua competência originária, facultada a delegação de atribuições para a prática de atos processuais;
+      <CF:art102:incI:alin> n) a ação em que todos os membros da magistratura sejam direta ou indiretamente interessados, e aquela em que mais da metade dos membros do tribunal de origem estejam impedidos ou sejam direta ou indiretamente interessados;
+      <CF:art102:incI:alio> o) os conflitos de competência entre o Superior Tribunal de Justiça e quaisquer tribunais, entre Tribunais Superiores, ou entre estes e qualquer outro tribunal;
+      <CF:art102:incI:alip> p) o pedido de medida cautelar das ações diretas de inconstitucionalidade;
+      <CF:art102:incI:aliq> q) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição do Presidente da República, do Congresso Nacional, da Câmara dos Deputados, do Senado Federal, das Mesas de uma dessas Casas Legislativas, do Tribunal de Contas da União, de um dos Tribunais Superiores, ou do próprio Supremo Tribunal Federal;
+      <CF:art102:incI:alir> r) as ações contra o Conselho Nacional de Justiça e contra o Conselho Nacional do Ministério Público; [EC 45]
+    <CF:art102:incII> II - julgar, em recurso ordinário:
+      <CF:art102:incII:alia> a) o habeas corpus , o mandado de segurança, o habeas data e o mandado de injunção decididos em única instância pelos Tribunais Superiores, se denegatória a decisão;
+      <CF:art102:incII:alib> b) o crime político;
+    <CF:art102:incIII> III - julgar, mediante recurso extraordinário, as causas decididas em única ou última instância, quando a decisão recorrida:
+      <CF:art102:incIII:alia> a) contrariar dispositivo desta Constituição;
+      <CF:art102:incIII:alib> b) declarar a inconstitucionalidade de tratado ou lei federal;
+      <CF:art102:incIII:alic> c) julgar válida lei ou ato de governo local contestado em face desta Constituição.
+      <CF:art102:incIII:alid> d) julgar válida lei local contestada em face de lei federal. [EC 45]
+  <CF:art102:par1> § 1 A argüição de descumprimento de preceito fundamental, decorrente desta Constituição, será apreciada pelo Supremo Tribunal Federal, na forma da lei.
+  <CF:art102:par2> § 2 As decisões definitivas de mérito, proferidas pelo Supremo Tribunal Federal, nas ações diretas de inconstitucionalidade e nas ações declaratórias de constitucionalidade produzirão eficácia contra todos e efeito vinculante, relativamente aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal. [EC 45]
+  <CF:art102:par3> § 3 No recurso extraordinário o recorrente deverá demonstrar a repercussão geral das questões constitucionais discutidas no caso, nos termos da lei, a fim de que o Tribunal examine a admissão do recurso, somente podendo recusá-lo pela manifestação de dois terços de seus membros. [EC 45]
+<CF:art103:caput> Art. 103 Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: [EC 45]
+    <CF:art103:incI> I - o Presidente da República;
+    <CF:art103:incII> II - a Mesa do Senado Federal;
+    <CF:art103:incIII> III - a Mesa da Câmara dos Deputados;
+    <CF:art103:incIV> IV - a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal; [EC 45]
+    <CF:art103:incV> V - o Governador de Estado ou do Distrito Federal; [EC 45]
+    <CF:art103:incVI> VI - o Procurador-Geral da República;
+    <CF:art103:incVII> VII - o Conselho Federal da Ordem dos Advogados do Brasil;
+    <CF:art103:incVIII> VIII - partido político com representação no Congresso Nacional;
+    <CF:art103:incIX> IX - confederação sindical ou entidade de classe de âmbito nacional.
+  <CF:art103:par1> § 1 O Procurador-Geral da República deverá ser previamente ouvido nas ações de inconstitucionalidade e em todos os processos de competência do Supremo Tribunal Federal.
+  <CF:art103:par2> § 2 Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias.
+  <CF:art103:par3> § 3 Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.
+<CF:art103-A:caput> Art. 103-A O Supremo Tribunal Federal poderá, de ofício ou por provocação, mediante decisão de dois terços dos seus membros, após reiteradas decisões sobre matéria constitucional, aprovar súmula que, a partir de sua publicação na imprensa oficial, terá efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento, na forma estabelecida em lei. . [EC 45]
+  <CF:art103-A:par1> § 1 A súmula terá por objetivo a validade, a interpretação e a eficácia de normas determinadas, acerca das quais haja controvérsia atual entre órgãos judiciários ou entre esses e a administração pública que acarrete grave insegurança jurídica e relevante multiplicação de processos sobre questão idêntica. [EC 45]
+  <CF:art103-A:par2> § 2 Sem prejuízo do que vier a ser estabelecido em lei, a aprovação, revisão ou cancelamento de súmula poderá ser provocada por aqueles que podem propor a ação direta de inconstitucionalidade. [EC 45]
+  <CF:art103-A:par3> § 3 Do ato administrativo ou decisão judicial que contrariar a súmula aplicável ou que indevidamente a aplicar, caberá reclamação ao Supremo Tribunal Federal que, julgando-a procedente, anulará o ato administrativo ou cassará a decisão judicial reclamada, e determinará que outra seja proferida com ou sem a aplicação da súmula, conforme o caso. [EC 45]
+<CF:art103-B:caput> Art. 103-B O Conselho Nacional de Justiça compõe-se de 15 (quinze) membros com mandato de 2 (dois) anos, admitida 1 (uma) recondução, sendo: [EC 61]
+    <CF:art103-B:incI> I - o Presidente do Supremo Tribunal Federal; [EC 61]
+    <CF:art103-B:incII> II - um Ministro do Superior Tribunal de Justiça, indicado pelo respectivo tribunal; [EC 45]
+    <CF:art103-B:incIII> III - um Ministro do Tribunal Superior do Trabalho, indicado pelo respectivo tribunal; [EC 45]
+    <CF:art103-B:incIV> IV - um desembargador de Tribunal de Justiça, indicado pelo Supremo Tribunal Federal; [EC 45]
+    <CF:art103-B:incV> V - um juiz estadual, indicado pelo Supremo Tribunal Federal; [EC 45]
+    <CF:art103-B:incVI> VI - um juiz de Tribunal Regional Federal, indicado pelo Superior Tribunal de Justiça; [EC 45]
+    <CF:art103-B:incVII> VII - um juiz federal, indicado pelo Superior Tribunal de Justiça; [EC 45]
+    <CF:art103-B:incVIII> VIII - um juiz de Tribunal Regional do Trabalho, indicado pelo Tribunal Superior do Trabalho; [EC 45]
+    <CF:art103-B:incIX> IX - um juiz do trabalho, indicado pelo Tribunal Superior do Trabalho; [EC 45]
+    <CF:art103-B:incX> X - um membro do Ministério Público da União, indicado pelo Procurador-Geral da República; [EC 45]
+    <CF:art103-B:incXI> XI - um membro do Ministério Público estadual, escolhido pelo Procurador-Geral da República dentre os nomes indicados pelo órgão competente de cada instituição estadual; [EC 45]
+    <CF:art103-B:incXII> XII - dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil; [EC 45]
+    <CF:art103-B:incXIII> XIII - dois cidadãos, de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal. [EC 45]
+  <CF:art103-B:par1> § 1 O Conselho será presidido pelo Presidente do Supremo Tribunal Federal e, nas suas ausências e impedimentos, pelo Vice-Presidente do Supremo Tribunal Federal. [EC 61]
+  <CF:art103-B:par2> § 2 Os demais membros do Conselho serão nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal. [EC 61]
+  <CF:art103-B:par3> § 3 Não efetuadas, no prazo legal, as indicações previstas neste artigo, caberá a escolha ao Supremo Tribunal Federal. [EC 45]
+  <CF:art103-B:par4> § 4 Compete ao Conselho o controle da atuação administrativa e financeira do Poder Judiciário e do cumprimento dos deveres funcionais dos juízes, cabendo-lhe, além de outras atribuições que lhe forem conferidas pelo Estatuto da Magistratura: [EC 45]
+    <CF:art103-B:par4:incI> I - zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; [EC 142]
+    <CF:art103-B:par4:incII> II - zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Poder Judiciário, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência do Tribunal de Contas da União; [EC 45]
+    <CF:art103-B:par4:incIII> III - receber e conhecer das reclamações contra membros ou órgãos do Poder Judiciário, inclusive contra seus serviços auxiliares, serventias e órgãos prestadores de serviços notariais e de registro que atuem por delegação do poder público ou oficializados, sem prejuízo da competência disciplinar e correicional dos tribunais, podendo avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas, assegurada ampla defesa; [EC 103]
+    <CF:art103-B:par4:incIV> IV - representar ao Ministério Público, no caso de crime contra a administração pública ou de abuso de autoridade; [EC 45]
+    <CF:art103-B:par4:incV> V - rever, de ofício ou mediante provocação, os processos disciplinares de juízes e membros de tribunais julgados há menos de um ano; [EC 45]
+    <CF:art103-B:par4:incVI> VI - elaborar semestralmente relatório estatístico sobre processos e sentenças prolatadas, por unidade da Federação, nos diferentes órgãos do Poder Judiciário; [EC 45]
+    <CF:art103-B:par4:incVII> VII - elaborar relatório anual, propondo as providências que julgar necessárias, sobre a situação do Poder Judiciário no País e as atividades do Conselho, o qual deve integrar mensagem do Presidente do Supremo Tribunal Federal a ser remetida ao Congresso Nacional, por ocasião da abertura da sessão legislativa. [EC 45]
+  <CF:art103-B:par5> § 5 O Ministro do Superior Tribunal de Justiça exercerá a função de Ministro-Corregedor e ficará excluído da distribuição de processos no Tribunal, competindo-lhe, além das atribuições que lhe forem conferidas pelo Estatuto da Magistratura, as seguintes: [EC 45]
+    <CF:art103-B:par5:incI> I - receber as reclamações e denúncias, de qualquer interessado, relativas aos magistrados e aos serviços judiciários; [EC 45]
+    <CF:art103-B:par5:incII> II - exercer funções executivas do Conselho, de inspeção e de correição geral; [EC 45]
+    <CF:art103-B:par5:incIII> III - requisitar e designar magistrados, delegando-lhes atribuições, e requisitar servidores de juízos ou tribunais, inclusive nos Estados, Distrito Federal e Territórios. [EC 45]
+  <CF:art103-B:par6> § 6 Junto ao Conselho oficiarão o Procurador-Geral da República e o Presidente do Conselho Federal da Ordem dos Advogados do Brasil. [EC 45]
+  <CF:art103-B:par7> § 7 A União, inclusive no Distrito Federal e nos Territórios, criará ouvidorias de justiça, competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Poder Judiciário, ou contra seus serviços auxiliares, representando diretamente ao Conselho Nacional de Justiça. [EC 45]
+<CF:art104:caput> Art. 104 O Superior Tribunal de Justiça compõe-se de, no mínimo, trinta e três Ministros.
+  <CF:art104:parunico> Parágrafo único Os Ministros do Superior Tribunal de Justiça serão nomeados pelo Presidente da República, dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada, depois de aprovada a escolha pela maioria absoluta do Senado Federal, sendo: [EC 122]
+    <CF:art104:parunico:incI> I - um terço dentre juízes dos Tribunais Regionais Federais e um terço dentre desembargadores dos Tribunais de Justiça, indicados em lista tríplice elaborada pelo próprio Tribunal;
+    <CF:art104:parunico:incII> II - um terço, em partes iguais, dentre advogados e membros do Ministério Público Federal, Estadual, do Distrito Federal e Territórios, alternadamente, indicados na forma do art. 94.
+<CF:art105:caput> Art. 105 Compete ao Superior Tribunal de Justiça:
+    <CF:art105:incI> I - processar e julgar, originariamente:
+      <CF:art105:incI:alia> a) nos crimes comuns, os Governadores dos Estados e do Distrito Federal, e, nestes e nos de responsabilidade, os desembargadores dos Tribunais de Justiça dos Estados e do Distrito Federal, os membros dos Tribunais de Contas dos Estados e do Distrito Federal, os dos Tribunais Regionais Federais, dos Tribunais Regionais Eleitorais e do Trabalho, os membros dos Conselhos ou Tribunais de Contas dos Municípios e os do Ministério Público da União que oficiem perante tribunais;
+      <CF:art105:incI:alib> b) os mandados de segurança e os habeas data contra ato de Ministro de Estado, dos Comandantes da Marinha, do Exército e da Aeronáutica ou do próprio Tribunal; [EC 23]
+      <CF:art105:incI:alic> c) os habeas corpus, quando o coator ou paciente for qualquer das pessoas mencionadas na alínea a, ou quando o coator for tribunal sujeito à sua jurisdição, Ministro de Estado ou Comandante da Marinha, do Exército ou da Aeronáutica, ressalvada a competência da Justiça Eleitoral; [EC 23]
+      <CF:art105:incI:alid> d) os conflitos de competência entre quaisquer tribunais, ressalvado o disposto no art. 102, I, "o", bem como entre tribunal e juízes a ele não vinculados e entre juízes vinculados a tribunais diversos;
+      <CF:art105:incI:alie> e) as revisões criminais e as ações rescisórias de seus julgados;
+      <CF:art105:incI:alif> f) a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões;
+      <CF:art105:incI:alig> g) os conflitos de atribuições entre autoridades administrativas e judiciárias da União, ou entre autoridades judiciárias de um Estado e administrativas de outro ou do Distrito Federal, ou entre as deste e da União;
+      <CF:art105:incI:alih> h) o mandado de injunção, quando a elaboração da norma regulamentadora for atribuição de órgão, entidade ou autoridade federal, da administração direta ou indireta, excetuados os casos de competência do Supremo Tribunal Federal e dos órgãos da Justiça Militar, da Justiça Eleitoral, da Justiça do Trabalho e da Justiça Federal;
+      <CF:art105:incI:alii> i) a homologação de sentenças estrangeiras e a concessão de exequatur às cartas rogatórias; [EC 45]
+      <CF:art105:incI:alij> j) os conflitos entre entes federativos, ou entre estes e o Comitê Gestor do Imposto sobre Bens e Serviços, relacionados aos tributos previstos nos arts. 156-A e 195, V; [EC 132]
+    <CF:art105:incII> II - julgar, em recurso ordinário:
+      <CF:art105:incII:alia> a) os habeas corpus decididos em única ou última instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão for denegatória;
+      <CF:art105:incII:alib> b) os mandados de segurança decididos em única instância pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando denegatória a decisão;
+      <CF:art105:incII:alic> c) as causas em que forem partes Estado estrangeiro ou organismo internacional, de um lado, e, do outro, Município ou pessoa residente ou domiciliada no País;
+    <CF:art105:incIII> III - julgar, em recurso especial, as causas decididas, em única ou última instância, pelos Tribunais Regionais Federais ou pelos tribunais dos Estados, do Distrito Federal e Territórios, quando a decisão recorrida:
+      <CF:art105:incIII:alia> a) contrariar tratado ou lei federal, ou negar-lhes vigência;
+      <CF:art105:incIII:alib> b) julgar válido ato de governo local contestado em face de lei federal; [EC 45]
+      <CF:art105:incIII:alic> c) der a lei federal interpretação divergente da que lhe haja atribuído outro tribunal.
+  <CF:art105:par1> § 1 Funcionarão junto ao Superior Tribunal de Justiça:
+    <CF:art105:par1:incI> I - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados, cabendo-lhe, dentre outras funções, regulamentar os cursos oficiais para o ingresso e promoção na carreira; [EC 45]
+    <CF:art105:par1:incII> II - o Conselho da Justiça Federal, cabendo-lhe exercer, na forma da lei, a supervisão administrativa e orçamentária da Justiça Federal de primeiro e segundo graus, como órgão central do sistema e com poderes correicionais, cujas decisões terão caráter vinculante. [EC 45]
+  <CF:art105:par2> § 2 No recurso especial, o recorrente deve demonstrar a relevância das questões de direito federal infraconstitucional discutidas no caso, nos termos da lei, a fim de que a admissão do recurso seja examinada pelo Tribunal, o qual somente pode dele não conhecer com base nesse motivo pela manifestação de 2/3 (dois terços) dos membros do órgão competente para o julgamento. Vigência [EC 125]
+  <CF:art105:par3> § 3 Haverá a relevância de que trata o § 2º deste artigo nos seguintes casos: [EC 125]
+    <CF:art105:par3:incI> I - ações penais; [EC 125]
+    <CF:art105:par3:incII> II - ações de improbidade administrativa; [EC 125]
+    <CF:art105:par3:incIII> III - ações cujo valor da causa ultrapasse 500 (quinhentos) salários mínimos; [EC 125]
+    <CF:art105:par3:incIV> IV - ações que possam gerar inelegibilidade; [EC 125]
+    <CF:art105:par3:incV> V - hipóteses em que o acórdão recorrido contrariar jurisprudência dominante do Superior Tribunal de Justiça; [EC 125]
+    <CF:art105:par3:incVI> VI - outras hipóteses previstas em lei. [EC 125]
+<CF:art106:caput> Art. 106 São órgãos da Justiça Federal:
+    <CF:art106:incI> I - os Tribunais Regionais Federais;
+    <CF:art106:incII> II - os Juízes Federais.
+<CF:art107:caput> Art. 107 Os Tribunais Regionais Federais compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo: [EC 122]
+    <CF:art107:incI> I - um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público Federal com mais de dez anos de carreira;
+    <CF:art107:incII> II - os demais, mediante promoção de juízes federais com mais de cinco anos de exercício, por antigüidade e merecimento, alternadamente.
+  <CF:art107:par1> § 1 A lei disciplinará a remoção ou a permuta de juízes dos Tribunais Regionais Federais e determinará sua jurisdição e sede.
+  <CF:art107:par2> § 2 Os Tribunais Regionais Federais instalarão a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários. [EC 45]
+  <CF:art107:par3> § 3 Os Tribunais Regionais Federais poderão funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo. [EC 45]
+<CF:art108:caput> Art. 108 Compete aos Tribunais Regionais Federais:
+    <CF:art108:incI> I - processar e julgar, originariamente:
+      <CF:art108:incI:alia> a) os juízes federais da área de sua jurisdição, incluídos os da Justiça Militar e da Justiça do Trabalho, nos crimes comuns e de responsabilidade, e os membros do Ministério Público da União, ressalvada a competência da Justiça Eleitoral;
+      <CF:art108:incI:alib> b) as revisões criminais e as ações rescisórias de julgados seus ou dos juízes federais da região;
+      <CF:art108:incI:alic> c) os mandados de segurança e os habeas data contra ato do próprio Tribunal ou de juiz federal;
+      <CF:art108:incI:alid> d) os habeas corpus, quando a autoridade coatora for juiz federal;
+      <CF:art108:incI:alie> e) os conflitos de competência entre juízes federais vinculados ao Tribunal;
+    <CF:art108:incII> II - julgar, em grau de recurso, as causas decididas pelos juízes federais e pelos juízes estaduais no exercício da competência federal da área de sua jurisdição.
+<CF:art109:caput> Art. 109 Aos juízes federais compete processar e julgar:
+    <CF:art109:incI> I - as causas em que a União, entidade autárquica ou empresa pública federal forem interessadas na condição de autoras, rés, assistentes ou oponentes, exceto as de falência, as de acidentes de trabalho e as sujeitas à Justiça Eleitoral e à Justiça do Trabalho;
+    <CF:art109:incII> II - as causas entre Estado estrangeiro ou organismo internacional e Município ou pessoa domiciliada ou residente no País;
+    <CF:art109:incIII> III - as causas fundadas em tratado ou contrato da União com Estado estrangeiro ou organismo internacional;
+    <CF:art109:incIV> IV - os crimes políticos e as infrações penais praticadas em detrimento de bens, serviços ou interesse da União ou de suas entidades autárquicas ou empresas públicas, excluídas as contravenções e ressalvada a competência da Justiça Militar e da Justiça Eleitoral;
+    <CF:art109:incV> V - os crimes previstos em tratado ou convenção internacional, quando, iniciada a execução no País, o resultado tenha ou devesse ter ocorrido no estrangeiro, ou reciprocamente;
+    <CF:art109:incV-A> V-A - as causas relativas a direitos humanos a que se refere o § 5º deste artigo; [EC 45]
+    <CF:art109:incVI> VI - os crimes contra a organização do trabalho e, nos casos determinados por lei, contra o sistema financeiro e a ordem econômico-financeira;
+    <CF:art109:incVII> VII - os habeas corpus , em matéria criminal de sua competência ou quando o constrangimento provier de autoridade cujos atos não estejam diretamente sujeitos a outra jurisdição;
+    <CF:art109:incVIII> VIII - os mandados de segurança e os habeas data contra ato de autoridade federal, excetuados os casos de competência dos tribunais federais;
+    <CF:art109:incIX> IX - os crimes cometidos a bordo de navios ou aeronaves, ressalvada a competência da Justiça Militar;
+    <CF:art109:incX> X - os crimes de ingresso ou permanência irregular de estrangeiro, a execução de carta rogatória, após o "exequatur", e de sentença estrangeira, após a homologação, as causas referentes à nacionalidade, inclusive a respectiva opção, e à naturalização;
+    <CF:art109:incXI> XI - a disputa sobre direitos indígenas.
+  <CF:art109:par1> § 1 As causas em que a União for autora serão aforadas na seção judiciária onde tiver domicílio a outra parte.
+  <CF:art109:par2> § 2 As causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa, ou, ainda, no Distrito Federal.
+  <CF:art109:par3> § 3 Lei poderá autorizar que as causas de competência da Justiça Federal em que forem parte instituição de previdência social e segurado possam ser processadas e julgadas na justiça estadual quando a comarca do domicílio do segurado não for sede de vara federal. [EC 103]
+  <CF:art109:par4> § 4 Na hipótese do parágrafo anterior, o recurso cabível será sempre para o Tribunal Regional Federal na área de jurisdição do juiz de primeiro grau.
+  <CF:art109:par5> § 5 Nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o Superior Tribunal de Justiça, em qualquer fase do inquérito ou processo, incidente de deslocamento de competência para a Justiça Federal. [EC 45]
+<CF:art110:caput> Art. 110 Cada Estado, bem como o Distrito Federal, constituirá uma seção judiciária que terá por sede a respectiva Capital, e varas localizadas segundo o estabelecido em lei.
+  <CF:art110:parunico> Parágrafo único Nos Territórios Federais, a jurisdição e as atribuições cometidas aos juízes federais caberão aos juízes da justiça local, na forma da lei. [EC 92]
+<CF:art111:caput> Art. 111 São órgãos da Justiça do Trabalho:
+    <CF:art111:incI> I - o Tribunal Superior do Trabalho;
+    <CF:art111:incII> II - os Tribunais Regionais do Trabalho;
+    <CF:art111:incIII> III - Juizes do Trabalho. [EC 24]
+<CF:art111-A:caput> Art. 111-A O Tribunal Superior do Trabalho compõe-se de vinte e sete Ministros, escolhidos dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada, nomeados pelo Presidente da República após aprovação pela maioria absoluta do Senado Federal, sendo: [EC 122]
+    <CF:art111-A:incI> I - um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público do Trabalho com mais de dez anos de efetivo exercício, observado o disposto no art. 94; [EC 45]
+    <CF:art111-A:incII> II - os demais dentre juízes dos Tribunais Regionais do Trabalho, oriundos da magistratura da carreira, indicados pelo próprio Tribunal Superior. [EC 45]
+  <CF:art111-A:par1> § 1 A lei disporá sobre a competência do Tribunal Superior do Trabalho. [EC 45]
+  <CF:art111-A:par2> § 2 Funcionarão junto ao Tribunal Superior do Trabalho: [EC 45]
+    <CF:art111-A:par2:incI> I - a Escola Nacional de Formação e Aperfeiçoamento de Magistrados do Trabalho, cabendo-lhe, dentre outras funções, regulamentar os cursos oficiais para o ingresso e promoção na carreira; [EC 45]
+    <CF:art111-A:par2:incII> II - o Conselho Superior da Justiça do Trabalho, cabendo-lhe exercer, na forma da lei, a supervisão administrativa, orçamentária, financeira e patrimonial da Justiça do Trabalho de primeiro e segundo graus, como órgão central do sistema, cujas decisões terão efeito vinculante. [EC 45]
+  <CF:art111-A:par3> § 3 Compete ao Tribunal Superior do Trabalho processar e julgar, originariamente, a reclamação para a preservação de sua competência e garantia da autoridade de suas decisões. [EC 92]
+<CF:art112:caput> Art. 112 A lei criará varas da Justiça do Trabalho, podendo, nas comarcas não abrangidas por sua jurisdição, atribuí-la aos juízes de direito, com recurso para o respectivo Tribunal Regional do Trabalho. [EC 45]
+<CF:art113:caput> Art. 113 A lei disporá sobre a constituição, investidura, jurisdição, competência, garantias e condições de exercício dos órgãos da Justiça do Trabalho. [EC 24]
+<CF:art114:caput> Art. 114 Compete à Justiça do Trabalho processar e julgar: [EC 45]
+    <CF:art114:incI> I - as ações oriundas da relação de trabalho, abrangidos os entes de direito público externo e da administração pública direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios; [EC 45]
+    <CF:art114:incII> II - as ações que envolvam exercício do direito de greve; [EC 45]
+    <CF:art114:incIII> III - as ações sobre representação sindical, entre sindicatos, entre sindicatos e trabalhadores, e entre sindicatos e empregadores; [EC 45]
+    <CF:art114:incIV> IV - os mandados de segurança, habeas corpus e habeas data , quando o ato questionado envolver matéria sujeita à sua jurisdição; [EC 45]
+    <CF:art114:incV> V - os conflitos de competência entre órgãos com jurisdição trabalhista, ressalvado o disposto no art. 102, I, o; [EC 45]
+    <CF:art114:incVI> VI - as ações de indenização por dano moral ou patrimonial, decorrentes da relação de trabalho; [EC 45]
+    <CF:art114:incVII> VII - as ações relativas às penalidades administrativas impostas aos empregadores pelos órgãos de fiscalização das relações de trabalho; [EC 45]
+    <CF:art114:incVIII> VIII - a execução, de ofício, das contribuições sociais previstas no art. 195, I, a , e II, e seus acréscimos legais, decorrentes das sentenças que proferir; [EC 45]
+    <CF:art114:incIX> IX - outras controvérsias decorrentes da relação de trabalho, na forma da lei. [EC 45]
+  <CF:art114:par1> § 1 Frustrada a negociação coletiva, as partes poderão eleger árbitros.
+  <CF:art114:par2> § 2 Recusando-se qualquer das partes à negociação coletiva ou à arbitragem, é facultado às mesmas, de comum acordo, ajuizar dissídio coletivo de natureza econômica, podendo a Justiça do Trabalho decidir o conflito, respeitadas as disposições mínimas legais de proteção ao trabalho, bem como as convencionadas anteriormente. [EC 45]
+  <CF:art114:par3> § 3 Em caso de greve em atividade essencial, com possibilidade de lesão do interesse público, o Ministério Público do Trabalho poderá ajuizar dissídio coletivo, competindo à Justiça do Trabalho decidir o conflito. [EC 45]
+<CF:art115:caput> Art. 115 Os Tribunais Regionais do Trabalho compõem-se de, no mínimo, sete juízes, recrutados, quando possível, na respectiva região e nomeados pelo Presidente da República dentre brasileiros com mais de trinta e menos de setenta anos de idade, sendo: [EC 122]
+    <CF:art115:incI> I - um quinto dentre advogados com mais de dez anos de efetiva atividade profissional e membros do Ministério Público do Trabalho com mais de dez anos de efetivo exercício, observado o disposto no art. 94; [EC 45]
+    <CF:art115:incII> II - os demais, mediante promoção de juízes do trabalho por antigüidade e merecimento, alternadamente. [EC 45]
+  <CF:art115:par1> § 1 Os Tribunais Regionais do Trabalho instalarão a justiça itinerante, com a realização de audiências e demais funções de atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários. [EC 45]
+  <CF:art115:par2> § 2 Os Tribunais Regionais do Trabalho poderão funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo. [EC 45]
+<CF:art116:caput> Art. 116 Nas Varas do Trabalho, a jurisdição será exercida por um juiz singular. [EC 24]
+<CF:art118:caput> Art. 118 São órgãos da Justiça Eleitoral:
+    <CF:art118:incI> I - o Tribunal Superior Eleitoral;
+    <CF:art118:incII> II - os Tribunais Regionais Eleitorais;
+    <CF:art118:incIII> III - os Juízes Eleitorais;
+    <CF:art118:incIV> IV - as Juntas Eleitorais.
+<CF:art119:caput> Art. 119 O Tribunal Superior Eleitoral compor-se-á, no mínimo, de sete membros, escolhidos:
+    <CF:art119:incI> I - mediante eleição, pelo voto secreto:
+      <CF:art119:incI:alia> a) três juízes dentre os Ministros do Supremo Tribunal Federal;
+      <CF:art119:incI:alib> b) dois juízes dentre os Ministros do Superior Tribunal de Justiça;
+    <CF:art119:incII> II - por nomeação do Presidente da República, dois juízes dentre seis advogados de notável saber jurídico e idoneidade moral, indicados pelo Supremo Tribunal Federal.
+  <CF:art119:parunico> Parágrafo único O Tribunal Superior Eleitoral elegerá seu Presidente e o Vice-Presidente dentre os Ministros do Supremo Tribunal Federal, e o Corregedor Eleitoral dentre os Ministros do Superior Tribunal de Justiça.
+<CF:art120:caput> Art. 120 Haverá um Tribunal Regional Eleitoral na Capital de cada Estado e no Distrito Federal.
+  <CF:art120:par1> § 1 - Os Tribunais Regionais Eleitorais compor-se-ão:
+    <CF:art120:par1:incI> I - mediante eleição, pelo voto secreto:
+      <CF:art120:par1:incI:alia> a) de dois juízes dentre os desembargadores do Tribunal de Justiça;
+      <CF:art120:par1:incI:alib> b) de dois juízes, dentre juízes de direito, escolhidos pelo Tribunal de Justiça;
+    <CF:art120:par1:incII> II - de um juiz do Tribunal Regional Federal com sede na Capital do Estado ou no Distrito Federal, ou, não havendo, de juiz federal, escolhido, em qualquer caso, pelo Tribunal Regional Federal respectivo;
+    <CF:art120:par1:incIII> III - por nomeação, pelo Presidente da República, de dois juízes dentre seis advogados de notável saber jurídico e idoneidade moral, indicados pelo Tribunal de Justiça.
+  <CF:art120:par2> § 2 - O Tribunal Regional Eleitoral elegerá seu Presidente e o Vice-Presidente- dentre os desembargadores.
+<CF:art121:caput> Art. 121 Lei complementar disporá sobre a organização e competência dos tribunais, dos juízes de direito e das juntas eleitorais.
+  <CF:art121:par1> § 1 - Os membros dos tribunais, os juízes de direito e os integrantes das juntas eleitorais, no exercício de suas funções, e no que lhes for aplicável, gozarão de plenas garantias e serão inamovíveis.
+  <CF:art121:par2> § 2 - Os juízes dos tribunais eleitorais, salvo motivo justificado, servirão por dois anos, no mínimo, e nunca por mais de dois biênios consecutivos, sendo os substitutos escolhidos na mesma ocasião e pelo mesmo processo, em número igual para cada categoria.
+  <CF:art121:par3> § 3 - São irrecorríveis as decisões do Tribunal Superior Eleitoral, salvo as que contrariarem esta Constituição e as denegatórias de habeas corpus ou mandado de segurança.
+  <CF:art121:par4> § 4 - Das decisões dos Tribunais Regionais Eleitorais somente caberá recurso quando:
+    <CF:art121:par4:incI> I - forem proferidas contra disposição expressa desta Constituição ou de lei;
+    <CF:art121:par4:incII> II - ocorrer divergência na interpretação de lei entre dois ou mais tribunais eleitorais;
+    <CF:art121:par4:incIII> III - versarem sobre inelegibilidade ou expedição de diplomas nas eleições federais ou estaduais;
+    <CF:art121:par4:incIV> IV - anularem diplomas ou decretarem a perda de mandatos eletivos federais ou estaduais;
+    <CF:art121:par4:incV> V - denegarem habeas corpus , mandado de segurança, habeas data ou mandado de injunção.
+<CF:art122:caput> Art. 122 São órgãos da Justiça Militar:
+    <CF:art122:incI> I - o Superior Tribunal Militar;
+    <CF:art122:incII> II - os Tribunais e Juízes Militares instituídos por lei.
+<CF:art123:caput> Art. 123 O Superior Tribunal Militar compor-se-á de quinze Ministros vitalícios, nomeados pelo Presidente da República, depois de aprovada a indicação pelo Senado Federal, sendo três dentre oficiais-generais da Marinha, quatro dentre oficiais-generais do Exército, três dentre oficiais-generais da Aeronáutica, todos da ativa e do posto mais elevado da carreira, e cinco dentre civis.
+  <CF:art123:parunico> Parágrafo único Os Ministros civis serão escolhidos pelo Presidente da República dentre brasileiros com mais de trinta e cinco e menos de setenta anos de idade, sendo: [EC 122]
+    <CF:art123:parunico:incI> I - três dentre advogados de notório saber jurídico e conduta ilibada, com mais de dez anos de efetiva atividade profissional;
+    <CF:art123:parunico:incII> II - dois, por escolha paritária, dentre juízes auditores e membros do Ministério Público da Justiça Militar.
+<CF:art124:caput> Art. 124 À Justiça Militar compete processar e julgar os crimes militares definidos em lei.
+  <CF:art124:parunico> Parágrafo único A lei disporá sobre a organização, o funcionamento e a competência da Justiça Militar.
+<CF:art125:caput> Art. 125 Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição.
+  <CF:art125:par1> § 1 A competência dos tribunais será definida na Constituição do Estado, sendo a lei de organização judiciária de iniciativa do Tribunal de Justiça.
+  <CF:art125:par2> § 2 Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.
+  <CF:art125:par3> § 3 A lei estadual poderá criar, mediante proposta do Tribunal de Justiça, a Justiça Militar estadual, constituída, em primeiro grau, pelos juízes de direito e pelos Conselhos de Justiça e, em segundo grau, pelo próprio Tribunal de Justiça, ou por Tribunal de Justiça Militar nos Estados em que o efetivo militar seja superior a vinte mil integrantes. [EC 45]
+  <CF:art125:par4> § 4 Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças. [EC 45]
+  <CF:art125:par5> § 5 Compete aos juízes de direito do juízo militar processar e julgar, singularmente, os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares, cabendo ao Conselho de Justiça, sob a presidência de juiz de direito, processar e julgar os demais crimes militares. [EC 45]
+  <CF:art125:par6> § 6 O Tribunal de Justiça poderá funcionar descentralizadamente, constituindo Câmaras regionais, a fim de assegurar o pleno acesso do jurisdicionado à justiça em todas as fases do processo. [EC 45]
+  <CF:art125:par7> § 7 O Tribunal de Justiça instalará a justiça itinerante, com a realização de audiências e demais funções da atividade jurisdicional, nos limites territoriais da respectiva jurisdição, servindo-se de equipamentos públicos e comunitários. [EC 45]
+<CF:art126:caput> Art. 126 Para dirimir conflitos fundiários, o Tribunal de Justiça proporá a criação de varas especializadas, com competência exclusiva para questões agrárias. [EC 45]
+  <CF:art126:parunico> Parágrafo único Sempre que necessário à eficiente prestação jurisdicional, o juiz far-se-á presente no local do litígio. [EC 80]
+<CF:art127:caput> Art. 127 O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
+  <CF:art127:par1> § 1 - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
+  <CF:art127:par2> § 2 Ao Ministério Público é assegurada autonomia funcional e administrativa, podendo, observado o disposto no art. 169, propor ao Poder Legislativo a criação e extinção de seus cargos e serviços auxiliares, provendo-os por concurso público de provas ou de provas e títulos, a política remuneratória e os planos de carreira; a lei disporá sobre sua organização e funcionamento. [EC 19]
+  <CF:art127:par3> § 3 O Ministério Público elaborará sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias.
+  <CF:art127:par4> § 4 Se o Ministério Público não encaminhar a respectiva proposta orçamentária dentro do prazo estabelecido na lei de diretrizes orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites estipulados na forma do § 3º. [EC 45]
+  <CF:art127:par5> § 5 Se a proposta orçamentária de que trata este artigo for encaminhada em desacordo com os limites estipulados na forma do § 3º, o Poder Executivo procederá aos ajustes necessários para fins de consolidação da proposta orçamentária anual. [EC 45]
+  <CF:art127:par6> § 6 Durante a execução orçamentária do exercício, não poderá haver a realização de despesas ou a assunção de obrigações que extrapolem os limites estabelecidos na lei de diretrizes orçamentárias, exceto se previamente autorizadas, mediante a abertura de créditos suplementares ou especiais. [EC 45]
+<CF:art128:caput> Art. 128 O Ministério Público abrange:
+    <CF:art128:incI> I - o Ministério Público da União, que compreende:
+      <CF:art128:incI:alia> a) o Ministério Público Federal;
+      <CF:art128:incI:alib> b) o Ministério Público do Trabalho;
+      <CF:art128:incI:alic> c) o Ministério Público Militar;
+      <CF:art128:incI:alid> d) o Ministério Público do Distrito Federal e Territórios;
+    <CF:art128:incII> II - os Ministérios Públicos dos Estados.
+  <CF:art128:par1> § 1 O Ministério Público da União tem por chefe o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira, maiores de trinta e cinco anos, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de dois anos, permitida a recondução.
+  <CF:art128:par2> § 2 A destituição do Procurador-Geral da República, por iniciativa do Presidente da República, deverá ser precedida de autorização da maioria absoluta do Senado Federal.
+  <CF:art128:par3> § 3 Os Ministérios Públicos dos Estados e o do Distrito Federal e Territórios formarão lista tríplice dentre integrantes da carreira, na forma da lei respectiva, para escolha de seu Procurador-Geral, que será nomeado pelo Chefe do Poder Executivo, para mandato de dois anos, permitida uma recondução.
+  <CF:art128:par4> § 4 Os Procuradores-Gerais nos Estados e no Distrito Federal e Territórios poderão ser destituídos por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar respectiva.
+  <CF:art128:par5> § 5 Leis complementares da União e dos Estados, cuja iniciativa é facultada aos respectivos Procuradores-Gerais, estabelecerão a organização, as atribuições e o estatuto de cada Ministério Público, observadas, relativamente a seus membros:
+    <CF:art128:par5:incI> I - as seguintes garantias:
+      <CF:art128:par5:incI:alia> a) vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transitada em julgado;
+      <CF:art128:par5:incI:alib> b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa; [EC 45]
+      <CF:art128:par5:incI:alic> c) irredutibilidade de subsídio, fixado na forma do art. 39, § 4º, e ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III, 153, § 2º, I; [EC 19]
+    <CF:art128:par5:incII> II - as seguintes vedações:
+      <CF:art128:par5:incII:alia> a) receber, a qualquer título e sob qualquer pretexto, honorários, percentagens ou custas processuais;
+      <CF:art128:par5:incII:alib> b) exercer a advocacia;
+      <CF:art128:par5:incII:alic> c) participar de sociedade comercial, na forma da lei;
+      <CF:art128:par5:incII:alid> d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério;
+      <CF:art128:par5:incII:alie> e) exercer atividade político-partidária; [EC 45]
+      <CF:art128:par5:incII:alif> f) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei. [EC 45]
+  <CF:art128:par6> § 6 Aplica-se aos membros do Ministério Público o disposto no art. 95, parágrafo único, V. [EC 45]
+<CF:art129:caput> Art. 129 São funções institucionais do Ministério Público:
+    <CF:art129:incI> I - promover, privativamente, a ação penal pública, na forma da lei;
+    <CF:art129:incII> II - zelar pelo efetivo respeito dos Poderes Públicos e dos serviços de relevância pública aos direitos assegurados nesta Constituição, promovendo as medidas necessárias a sua garantia;
+    <CF:art129:incIII> III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos;
+    <CF:art129:incIV> IV - promover a ação de inconstitucionalidade ou representação para fins de intervenção da União e dos Estados, nos casos previstos nesta Constituição;
+    <CF:art129:incV> V - defender judicialmente os direitos e interesses das populações indígenas;
+    <CF:art129:incVI> VI - expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e documentos para instruí-los, na forma da lei complementar respectiva;
+    <CF:art129:incVII> VII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior;
+    <CF:art129:incVIII> VIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais;
+    <CF:art129:incIX> IX - exercer outras funções que lhe forem conferidas, desde que compatíveis com sua finalidade, sendo-lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.
+  <CF:art129:par1> § 1 - A legitimação do Ministério Público para as ações civis previstas neste artigo não impede a de terceiros, nas mesmas hipóteses, segundo o disposto nesta Constituição e na lei.
+  <CF:art129:par2> § 2 As funções do Ministério Público só podem ser exercidas por integrantes da carreira, que deverão residir na comarca da respectiva lotação, salvo autorização do chefe da instituição. [EC 45]
+  <CF:art129:par3> § 3 O ingresso na carreira do Ministério Público far-se-á mediante concurso público de provas e títulos, assegurada a participação da Ordem dos Advogados do Brasil em sua realização, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e observando-se, nas nomeações, a ordem de classificação. [EC 45]
+  <CF:art129:par4> § 4 Aplica-se ao Ministério Público, no que couber, o disposto no art. 93. [EC 45]
+  <CF:art129:par5> § 5 A distribuição de processos no Ministério Público será imediata. [EC 45]
+<CF:art130:caput> Art. 130 Aos membros do Ministério Público junto aos Tribunais de Contas aplicam-se as disposições desta seção pertinentes a direitos, vedações e forma de investidura.
+<CF:art130-A:caput> Art. 130-A O Conselho Nacional do Ministério Público compõe-se de quatorze membros nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal, para um mandato de dois anos, admitida uma recondução, sendo: [EC 45]
+    <CF:art130-A:incI> I - o Procurador-Geral da República, que o preside; [EC 45]
+    <CF:art130-A:incII> II - quatro membros do Ministério Público da União, assegurada a representação de cada uma de suas carreiras; [EC 45]
+    <CF:art130-A:incIII> III - três membros do Ministério Público dos Estados; [EC 45]
+    <CF:art130-A:incIV> IV - dois juízes, indicados um pelo Supremo Tribunal Federal e outro pelo Superior Tribunal de Justiça; [EC 45]
+    <CF:art130-A:incV> V - dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil; [EC 45]
+    <CF:art130-A:incVI> VI - dois cidadãos de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal. [EC 45]
+  <CF:art130-A:par1> § 1 Os membros do Conselho oriundos do Ministério Público serão indicados pelos respectivos Ministérios Públicos, na forma da lei. [EC 45]
+  <CF:art130-A:par2> § 2 Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros, cabendo lhe: [EC 45]
+    <CF:art130-A:par2:incI> I - zelar pela autonomia funcional e administrativa do Ministério Público, podendo expedir atos regulamentares, no âmbito de sua competência, ou recomendar providências, vedada a adoção de quaisquer medidas que atentem contra as competências do Congresso Nacional; [EC 142]
+    <CF:art130-A:par2:incII> II - zelar pela observância do art. 37 e apreciar, de ofício ou mediante provocação, a legalidade dos atos administrativos praticados por membros ou órgãos do Ministério Público da União e dos Estados, podendo desconstituí-los, revê-los ou fixar prazo para que se adotem as providências necessárias ao exato cumprimento da lei, sem prejuízo da competência dos Tribunais de Contas; [EC 45]
+    <CF:art130-A:par2:incIII> III - receber e conhecer das reclamações contra membros ou órgãos do Ministério Público da União ou dos Estados, inclusive contra seus serviços auxiliares, sem prejuízo da competência disciplinar e correicional da instituição, podendo avocar processos disciplinares em curso, determinar a remoção ou a disponibilidade e aplicar outras sanções administrativas, assegurada ampla defesa; [EC 103]
+    <CF:art130-A:par2:incIV> IV - rever, de ofício ou mediante provocação, os processos disciplinares de membros do Ministério Público da União ou dos Estados julgados há menos de um ano; [EC 45]
+    <CF:art130-A:par2:incV> V - elaborar relatório anual, propondo as providências que julgar necessárias sobre a situação do Ministério Público no País e as atividades do Conselho, o qual deve integrar a mensagem prevista no art. 84, XI. [EC 45]
+  <CF:art130-A:par3> § 3 O Conselho escolherá, em votação secreta, um Corregedor nacional, dentre os membros do Ministério Público que o integram, vedada a recondução, competindo-lhe, além das atribuições que lhe forem conferidas pela lei, as seguintes: [EC 45]
+    <CF:art130-A:par3:incI> I - receber reclamações e denúncias, de qualquer interessado, relativas aos membros do Ministério Público e dos seus serviços auxiliares; [EC 45]
+    <CF:art130-A:par3:incII> II - exercer funções executivas do Conselho, de inspeção e correição geral; [EC 45]
+    <CF:art130-A:par3:incIII> III - requisitar e designar membros do Ministério Público, delegando-lhes atribuições, e requisitar servidores de órgãos do Ministério Público. [EC 45]
+  <CF:art130-A:par4> § 4 O Presidente do Conselho Federal da Ordem dos Advogados do Brasil oficiará junto ao Conselho. [EC 45]
+  <CF:art130-A:par5> § 5 Leis da União e dos Estados criarão ouvidorias do Ministério Público, competentes para receber reclamações e denúncias de qualquer interessado contra membros ou órgãos do Ministério Público, inclusive contra seus serviços auxiliares, representando diretamente ao Conselho Nacional do Ministério Público. [EC 19]
+<CF:art131:caput> Art. 131 A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
+  <CF:art131:par1> § 1 - A Advocacia-Geral da União tem por chefe o Advogado-Geral da União, de livre nomeação pelo Presidente da República dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada.
+  <CF:art131:par2> § 2 - O ingresso nas classes iniciais das carreiras da instituição de que trata este artigo far-se-á mediante concurso público de provas e títulos.
+  <CF:art131:par3> § 3 - Na execução da dívida ativa de natureza tributária, a representação da União cabe à Procuradoria-Geral da Fazenda Nacional, observado o disposto em lei.
+<CF:art132:caput> Art. 132 Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas. [EC 19]
+  <CF:art132:parunico> Parágrafo único Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias. [EC 80]
+<CF:art133:caput> Art. 133 O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei. [EC 80]
+<CF:art134:caput> Art. 134 A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do art. 5º desta Constituição Federal . [EC 80]
+  <CF:art134:par1> § 1 Lei complementar organizará a Defensoria Pública da União e do Distrito Federal e dos Territórios e prescreverá normas gerais para sua organização nos Estados, em cargos de carreira, providos, na classe inicial, mediante concurso público de provas e títulos, assegurada a seus integrantes a garantia da inamovibilidade e vedado o exercício da advocacia fora das atribuições institucionais.
+  <CF:art134:par2> § 2 Às Defensorias Públicas Estaduais são asseguradas autonomia funcional e administrativa e a iniciativa de sua proposta orçamentária dentro dos limites estabelecidos na lei de diretrizes orçamentárias e subordinação ao disposto no art. 99, § 2º . [EC 45]
+  <CF:art134:par3> § 3 Aplica-se o disposto no § 2º às Defensorias Públicas da União e do Distrito Federal. [EC 74]
+  <CF:art134:par4> § 4 São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional, aplicando-se também, no que couber, o disposto no art. 93 e no inciso II do art. 96 desta Constituição Federal. [EC 80]
+<CF:art135:caput> Art. 135 Os servidores integrantes das carreiras disciplinadas nas Seções II e III deste Capítulo serão remunerados na forma do art. 39, § 4º. [EC 19]
+<CF:art136:caput> Art. 136 O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza.
+  <CF:art136:par1> § 1 O decreto que instituir o estado de defesa determinará o tempo de sua duração, especificará as áreas a serem abrangidas e indicará, nos termos e limites da lei, as medidas coercitivas a vigorarem, dentre as seguintes:
+    <CF:art136:par1:incI> I - restrições aos direitos de:
+      <CF:art136:par1:incI:alia> a) reunião, ainda que exercida no seio das associações;
+      <CF:art136:par1:incI:alib> b) sigilo de correspondência;
+      <CF:art136:par1:incI:alic> c) sigilo de comunicação telegráfica e telefônica;
+    <CF:art136:par1:incII> II - ocupação e uso temporário de bens e serviços públicos, na hipótese de calamidade pública, respondendo a União pelos danos e custos decorrentes.
+  <CF:art136:par2> § 2 O tempo de duração do estado de defesa não será superior a trinta dias, podendo ser prorrogado uma vez, por igual período, se persistirem as razões que justificaram a sua decretação.
+  <CF:art136:par3> § 3 Na vigência do estado de defesa:
+    <CF:art136:par3:incI> I - a prisão por crime contra o Estado, determinada pelo executor da medida, será por este comunicada imediatamente ao juiz competente, que a relaxará, se não for legal, facultado ao preso requerer exame de corpo de delito à autoridade policial;
+    <CF:art136:par3:incII> II - a comunicação será acompanhada de declaração, pela autoridade, do estado físico e mental do detido no momento de sua autuação;
+    <CF:art136:par3:incIII> III - a prisão ou detenção de qualquer pessoa não poderá ser superior a dez dias, salvo quando autorizada pelo Poder Judiciário;
+    <CF:art136:par3:incIV> IV - é vedada a incomunicabilidade do preso.
+  <CF:art136:par4> § 4 Decretado o estado de defesa ou sua prorrogação, o Presidente da República, dentro de vinte e quatro horas, submeterá o ato com a respectiva justificação ao Congresso Nacional, que decidirá por maioria absoluta.
+  <CF:art136:par5> § 5 Se o Congresso Nacional estiver em recesso, será convocado, extraordinariamente, no prazo de cinco dias.
+  <CF:art136:par6> § 6 O Congresso Nacional apreciará o decreto dentro de dez dias contados de seu recebimento, devendo continuar funcionando enquanto vigorar o estado de defesa.
+  <CF:art136:par7> § 7 Rejeitado o decreto, cessa imediatamente o estado de defesa.
+<CF:art137:caput> Art. 137 O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de:
+    <CF:art137:incI> I - comoção grave de repercussão nacional ou ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa;
+    <CF:art137:incII> II - declaração de estado de guerra ou resposta a agressão armada estrangeira.
+  <CF:art137:parunico> Parágrafo único O Presidente da República, ao solicitar autorização para decretar o estado de sítio ou sua prorrogação, relatará os motivos determinantes do pedido, devendo o Congresso Nacional decidir por maioria absoluta.
+<CF:art138:caput> Art. 138 O decreto do estado de sítio indicará sua duração, as normas necessárias a sua execução e as garantias constitucionais que ficarão suspensas, e, depois de publicado, o Presidente da República designará o executor das medidas específicas e as áreas abrangidas.
+  <CF:art138:par1> § 1 O estado de sítio, no caso do art. 137, I, não poderá ser decretado por mais de trinta dias, nem prorrogado, de cada vez, por prazo superior; no do inciso II, poderá ser decretado por todo o tempo que perdurar a guerra ou a agressão armada estrangeira.
+  <CF:art138:par2> § 2 Solicitada autorização para decretar o estado de sítio durante o recesso parlamentar, o Presidente do Senado Federal, de imediato, convocará extraordinariamente o Congresso Nacional para se reunir dentro de cinco dias, a fim de apreciar o ato.
+  <CF:art138:par3> § 3 O Congresso Nacional permanecerá em funcionamento até o término das medidas coercitivas.
+<CF:art139:caput> Art. 139 Na vigência do estado de sítio decretado com fundamento no art. 137, I, só poderão ser tomadas contra as pessoas as seguintes medidas:
+    <CF:art139:incI> I - obrigação de permanência em localidade determinada;
+    <CF:art139:incII> II - detenção em edifício não destinado a acusados ou condenados por crimes comuns;
+    <CF:art139:incIII> III - restrições relativas à inviolabilidade da correspondência, ao sigilo das comunicações, à prestação de informações e à liberdade de imprensa, radiodifusão e televisão, na forma da lei;
+    <CF:art139:incIV> IV - suspensão da liberdade de reunião;
+    <CF:art139:incV> V - busca e apreensão em domicílio;
+    <CF:art139:incVI> VI - intervenção nas empresas de serviços públicos;
+    <CF:art139:incVII> VII - requisição de bens.
+  <CF:art139:parunico> Parágrafo único Não se inclui nas restrições do inciso III a difusão de pronunciamentos de parlamentares efetuados em suas Casas Legislativas, desde que liberada pela respectiva Mesa.
+<CF:art140:caput> Art. 140 A Mesa do Congresso Nacional, ouvidos os líderes partidários, designará Comissão composta de cinco de seus membros para acompanhar e fiscalizar a execução das medidas referentes ao estado de defesa e ao estado de sítio.
+<CF:art141:caput> Art. 141 Cessado o estado de defesa ou o estado de sítio, cessarão também seus efeitos, sem prejuízo da responsabilidade pelos ilícitos cometidos por seus executores ou agentes.
+  <CF:art141:parunico> Parágrafo único Logo que cesse o estado de defesa ou o estado de sítio, as medidas aplicadas em sua vigência serão relatadas pelo Presidente da República, em mensagem ao Congresso Nacional, com especificação e justificação das providências adotadas, com relação nominal dos atingidos e indicação das restrições aplicadas.
+<CF:art142:caput> Art. 142 As Forças Armadas, constituídas pela Marinha, pelo Exército e pela Aeronáutica, são instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República, e destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem.
+  <CF:art142:par1> § 1 Lei complementar estabelecerá as normas gerais a serem adotadas na organização, no preparo e no emprego das Forças Armadas.
+  <CF:art142:par2> § 2 Não caberá habeas corpus em relação a punições disciplinares militares.
+  <CF:art142:par3> § 3 Os membros das Forças Armadas são denominados militares, aplicando-se-lhes, além das que vierem a ser fixadas em lei, as seguintes disposições: [EC 18]
+    <CF:art142:par3:incI> I - as patentes, com prerrogativas, direitos e deveres a elas inerentes, são conferidas pelo Presidente da República e asseguradas em plenitude aos oficiais da ativa, da reserva ou reformados, sendo-lhes privativos os títulos e postos militares e, juntamente com os demais membros, o uso dos uniformes das Forças Armadas; [EC 18]
+    <CF:art142:par3:incII> II - o militar em atividade que tomar posse em cargo ou emprego público civil permanente, ressalvada a hipótese prevista no art. 37, inciso XVI, alínea "c", será transferido para a reserva, nos termos da lei; [EC 77]
+    <CF:art142:par3:incIII> III - o militar da ativa que, de acordo com a lei, tomar posse em cargo, emprego ou função pública civil temporária, não eletiva, ainda que da administração indireta, ressalvada a hipótese prevista no art. 37, inciso XVI, alínea "c", ficará agregado ao respectivo quadro e somente poderá, enquanto permanecer nessa situação, ser promovido por antiguidade, contando-se-lhe o tempo de serviço apenas para aquela promoção e transferência para a reserva, sendo depois de dois anos de afastamento, contínuos ou não, transferido para a reserva, nos termos da lei; [EC 77]
+    <CF:art142:par3:incIV> IV - ao militar são proibidas a sindicalização e a greve; [EC 18]
+    <CF:art142:par3:incV> V - o militar, enquanto em serviço ativo, não pode estar filiado a partidos políticos; [EC 18]
+    <CF:art142:par3:incVI> VI - o oficial só perderá o posto e a patente se for julgado indigno do oficialato ou com ele incompatível, por decisão de tribunal militar de caráter permanente, em tempo de paz, ou de tribunal especial, em tempo de guerra; [EC 18]
+    <CF:art142:par3:incVII> VII - o oficial condenado na justiça comum ou militar a pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, será submetido ao julgamento previsto no inciso anterior; [EC 18]
+    <CF:art142:par3:incVIII> VIII - aplica-se aos militares o disposto no art. 7º, incisos VIII, XII, XVII, XVIII, XIX e XXV, e no art. 37, incisos XI, XIII, XIV e XV, bem como, na forma da lei e com prevalência da atividade militar, no art. 37, inciso XVI, alínea "c"; [EC 77]
+    <CF:art142:par3:incX> X - a lei disporá sobre o ingresso nas Forças Armadas, os limites de idade, a estabilidade e outras condições de transferência do militar para a inatividade, os direitos, os deveres, a remuneração, as prerrogativas e outras situações especiais dos militares, consideradas as peculiaridades de suas atividades, inclusive aquelas cumpridas por força de compromissos internacionais e de guerra. [EC 18]
+<CF:art143:caput> Art. 143 O serviço militar é obrigatório nos termos da lei.
+  <CF:art143:par1> § 1 Às Forças Armadas compete, na forma da lei, atribuir serviço alternativo aos que, em tempo de paz, após alistados, alegarem imperativo de consciência, entendendo-se como tal o decorrente de crença religiosa e de convicção filosófica ou política, para se eximirem de atividades de caráter essencialmente militar.
+  <CF:art143:par2> § 2 - As mulheres e os eclesiásticos ficam isentos do serviço militar obrigatório em tempo de paz, sujeitos, porém, a outros encargos que a lei lhes atribuir. [EC 142]
+<CF:art144:caput> Art. 144 A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos: [EC 142]
+    <CF:art144:incI> I - polícia federal;
+    <CF:art144:incII> II - polícia rodoviária federal;
+    <CF:art144:incIV> IV - polícias civis;
+    <CF:art144:incV> V - polícias militares e corpos de bombeiros militares.
+    <CF:art144:incVI> VI - polícias penais federal, estaduais e distrital. [EC 104]
+    <CF:art144:incVII> VII - polícias municipais. [EC 142]
+  <CF:art144:par1> § 1 A polícia federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se a: [EC 19]
+    <CF:art144:par1:incI> I - apurar infrações penais: [EC 142]
+      <CF:art144:par1:incI:alia> a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV , e 52, inciso XIII, desta Constituição; [EC 142]
+      <CF:art144:par1:incI:alib> b) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público; [EC 142]
+    <CF:art144:par1:incII> II - prevenir e reprimir o tráfico ilícito de entorpecentes e drogas afins, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos públicos nas respectivas áreas de competência;
+    <CF:art144:par1:incIII> III - exercer as funções de polícia marítima, aeroportuária e de fronteiras; [EC 19]
+    <CF:art144:par1:incIV> IV - exercer, com exclusividade, as funções de polícia judiciária da União.
+  <CF:art144:par2> § 2 A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. [EC 142]
+  <CF:art144:par2-A> § 2-A O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para: [EC 142]
+    <CF:art144:par2-A:incI> I - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar; [EC 142]
+    <CF:art144:par2-A:incII> II - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores; [EC 142]
+    <CF:art144:par2-A:incIII> III - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre. [EC 142]
+  <CF:art144:par4> § 4 Às polícias civis, dirigidas por delegados de polícia de carreira, incumbem, ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, exceto as militares.
+  <CF:art144:par5> § 5 Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública; aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe a execução de atividades de defesa civil.
+  <CF:art144:par5-A> § 5-A Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei. [EC 142]
+  <CF:art144:par5-B> § 5-B Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas. [EC 142]
+  <CF:art144:par6> § 6 As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. [EC 142]
+  <CF:art144:par7> § 7 A lei disciplinará a organização e o funcionamento dos órgãos responsáveis pela segurança pública, de maneira a garantir a eficiência de suas atividades. Vigência
+  <CF:art144:par8> § 8 Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei.
+  <CF:art144:par8-A> § 8-A Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte: [EC 142]
+    <CF:art144:par8-A:incI> I - será realizada a acreditação periódica pelo conselho estadual de segurança pública e defesa social, em conformidade com a padronização nacional prevista em lei federal; [EC 142]
+    <CF:art144:par8-A:incII> II - para a criação da polícia municipal, são elegíveis os Municípios que: [EC 142]
+      <CF:art144:par8-A:incII:alia> a) demonstrem capacidade financeira, por meio de receita própria, compatível com a manutenção da corporação; [EC 142]
+      <CF:art144:par8-A:incII:alib> b) demonstrem o cumprimento integral da legislação a que se refere o § 8º deste artigo, na hipótese de já existir guarda municipal; [EC 142]
+      <CF:art144:par8-A:incII:alic> c) realizem a formação de acordo com os parâmetros nacionais básicos; [EC 142]
+      <CF:art144:par8-A:incII:alid> d) já tenham realizado a pactuação, prevista no inciso I deste parágrafo, que assegure a integração das ações de policiamento ostensivo e comunitário; [EC 142]
+    <CF:art144:par8-A:incIII> III - é vedada a coexistência, no âmbito do mesmo Município, de órgão municipal de segurança pública com atribuições sobrepostas. [EC 142]
+  <CF:art144:par8-B> § 8-B As guardas e as polícias municipais estão sujeitas ao controle externo pelo Ministério Público. [EC 142]
+  <CF:art144:par9> § 9 A remuneração dos servidores policiais integrantes dos órgãos relacionados neste artigo será fixada na forma do § 4º do art. 39. [EC 19]
+  <CF:art144:par10> § 10 A segurança viária, exercida para a preservação da ordem pública e da incolumidade das pessoas e do seu patrimônio nas vias públicas: [EC 82]
+    <CF:art144:par10:incI> I - compreende a educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito à mobilidade urbana eficiente; e [EC 82]
+    <CF:art144:par10:incII> II - compete, no âmbito dos Estados, do Distrito Federal e dos Municípios, aos respectivos órgãos ou entidades executivos e seus agentes de trânsito, estruturados em Carreira, na forma da lei. [EC 82]
+  <CF:art144:par11> § 11 A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei. [EC 142]
+  <CF:art144:par12> § 12 A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere: [EC 142]
+    <CF:art144:par12:incI> I - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e [EC 142]
+    <CF:art144:par12:incII> II - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional. [EC 142]
+  <CF:art144:par13> § 13 A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão. [EC 142]
+  <CF:art144:par14> § 14 A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei. [EC 142]
+  <CF:art144:par15> § 15 São competências comuns, na forma da lei, de todos os órgãos de segurança pública: [EC 142]
+    <CF:art144:par15:incI> I - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente; [EC 142]
+    <CF:art144:par15:incII> II - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão; [EC 142]
+    <CF:art144:par15:incIII> III - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave. [EC 142]
+<CF:art144-A:caput> Art. 144-A Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes: [EC 142]
+    <CF:art144-A:incI> I - atuação em força-tarefa intergovernamental ou interinstitucional, admitida a participação do Ministério Público, na forma da lei; [EC 142]
+    <CF:art144-A:incII> II - interoperabilidade de sistemas; [EC 142]
+    <CF:art144-A:incIII> III - compartilhamento de informações; [EC 142]
+    <CF:art144-A:incIV> IV - atuação articulada e cooperativa entre instituições e órgãos federais, distritais, estaduais e municipais na produção e no intercâmbio de provas e de informações de interesse da prevenção, da investigação ou da instrução criminal, nos termos da lei. [EC 142]
+  <CF:art144-A:par1> § 1 Os atos funcionais praticados pelos integrantes de força-tarefa terão validade em todo o território de sua atuação. [EC 142]
+  <CF:art144-A:par2> § 2 A lei prevista no § 7º do art. 144 desta Constituição disciplinará a organização e o funcionamento do Sistema Único de Segurança Pública, estabelecendo, no mínimo: [EC 142]
+    <CF:art144-A:par2:incI> I - as diretrizes de planejamento pactuado e de atuação descentralizada; [EC 142]
+    <CF:art144-A:par2:incII> II - o registro simplificado de infrações de menor potencial ofensivo; [EC 142]
+    <CF:art144-A:par2:incIII> III - as regras para aquisição de material de natureza militar; [EC 142]
+    <CF:art144-A:par2:incIV> IV - o regime jurídico especial para: [EC 142]
+      <CF:art144-A:par2:incIV:alia> a) o tratamento e o compartilhamento de dados, inclusive os sigilosos, assegurada a finalidade pública e a interoperabilidade; [EC 142]
+      <CF:art144-A:par2:incIV:alib> b) a regulação, a contratação e o desenvolvimento de tecnologias avançadas; [EC 142]
+      <CF:art144-A:par2:incIV:alic> c) a proteção a agentes públicos e colaboradores envolvidos no enfrentamento de organizações criminosas de alta periculosidade ou lesividade, extensiva a seus familiares. [EC 142]
+  <CF:art144-A:par3> § 3 A investidura em cargos de segurança pública e inteligência observará requisitos especiais, tais como a pesquisa social e o exame psicológico, nos termos da lei. [EC 142]
+  <CF:art144-A:par4> § 4 É dever de todos cooperar, na forma da lei, com procedimentos preventivos e de fiscalização da segurança pública. [EC 142]
+  <CF:art144-A:par5> § 5 Os órgãos de segurança pública, previstos nos incisos I a VI do caput do art. 144 desta Constituição , devem prevenir e reprimir as infrações praticadas por organizações criminosas de qualquer natureza ou por milícias privadas, e contra o meio ambiente, na forma da lei. [EC 142]
+<CF:art144-B:caput> Art. 144-B O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no § 5º-A do art. 144 desta Constituição : [EC 142]
+    <CF:art144-B:incI> I - alocar e transferir presos por critérios técnicos e legais; [EC 142]
+    <CF:art144-B:incII> II - exercer as funções de polícia administrativa no âmbito do Sistema de Execução Penal; [EC 142]
+    <CF:art144-B:incIII> III - executar o regime disciplinar interno e aplicar sanções administrativas; [EC 142]
+    <CF:art144-B:incIV> IV - organizar visitas e o atendimento jurídico e escolar; [EC 142]
+    <CF:art144-B:incV> V - operar tecnologias de segurança. [EC 142]
+<CF:art145:caput> Art. 145 A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
+    <CF:art145:incI> I - impostos;
+    <CF:art145:incII> II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+    <CF:art145:incIII> III - contribuição de melhoria, decorrente de obras públicas.
+  <CF:art145:par1> § 1 Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+  <CF:art145:par2> § 2 As taxas não poderão ter base de cálculo própria de impostos.
+  <CF:art145:par3> § 3 O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. [EC 132]
+  <CF:art145:par4> § 4 As alterações na legislação tributária buscarão atenuar efeitos regressivos. [EC 132]
+<CF:art146:caput> Art. 146 Cabe à lei complementar:
+    <CF:art146:incI> I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;
+    <CF:art146:incII> II - regular as limitações constitucionais ao poder de tributar;
+    <CF:art146:incIII> III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:
+      <CF:art146:incIII:alia> a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
+      <CF:art146:incIII:alib> b) obrigação, lançamento, crédito, prescrição e decadência tributários;
+      <CF:art146:incIII:alic> c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; [EC 132]
+      <CF:art146:incIII:alid> d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239. [EC 132]
+  <CF:art146:par1> § 1 A lei complementar de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que: [EC 132]
+    <CF:art146:par1:incI> I - será opcional para o contribuinte; [EC 132]
+    <CF:art146:par1:incII> II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado; [EC 132]
+    <CF:art146:par1:incIII> III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; [EC 132]
+    <CF:art146:par1:incIV> IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. [EC 132]
+  <CF:art146:par2> § 2 É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único. [EC 132]
+  <CF:art146:par3> § 3 Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção: [EC 132]
+    <CF:art146:par3:incI> I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e [EC 132]
+    <CF:art146:par3:incII> II - será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único. [EC 132]
+<CF:art146-A:caput> Art. 146-A Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo. [EC 42]
+<CF:art147:caput> Art. 147 Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
+<CF:art148:caput> Art. 148 A União, mediante lei complementar, poderá instituir empréstimos compulsórios:
+    <CF:art148:incI> I - para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;
+    <CF:art148:incII> II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
+  <CF:art148:parunico> Parágrafo único A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.
+<CF:art149:caput> Art. 149 Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+  <CF:art149:par1> § 1 A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões. [EC 103]
+  <CF:art149:par1-A> § 1-A Quando houver deficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário-mínimo. [EC 103]
+  <CF:art149:par1-B> § 1-B Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o deficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas. [EC 103]
+  <CF:art149:par1-C> § 1-C A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do deficit e vigorará por período determinado, contado da data de sua instituição. [EC 103]
+  <CF:art149:par2> § 2 As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: [EC 33]
+    <CF:art149:par2:incI> I - não incidirão sobre as receitas decorrentes de exportação; [EC 33]
+    <CF:art149:par2:incII> II - incidirão também sobre a importação de produtos estrangeiros ou serviços; [EC 42]
+    <CF:art149:par2:incIII> III - poderão ter alíquotas: [EC 33]
+      <CF:art149:par2:incIII:alia> a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro; [EC 33]
+      <CF:art149:par2:incIII:alib> b) específica, tendo por base a unidade de medida adotada. [EC 33]
+  <CF:art149:par3> § 3 A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei. [EC 33]
+  <CF:art149:par4> § 4 A lei definirá as hipóteses em que as contribuições incidirão uma única vez. [EC 33]
+<CF:art149-A:caput> Art. 149-A Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. [EC 132]
+  <CF:art149-A:parunico> Parágrafo único É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica. [EC 39]
+<CF:art149-B:caput> Art. 149-B Os tributos previstos nos arts. 156-A e 195, V, observarão as mesmas regras em relação a: [EC 132]
+    <CF:art149-B:incI> I - fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos; [EC 132]
+    <CF:art149-B:incII> II - imunidades; [EC 132]
+    <CF:art149-B:incIII> III - regimes específicos, diferenciados ou favorecidos de tributação; [EC 132]
+    <CF:art149-B:incIV> IV - regras de não cumulatividade e de creditamento. [EC 132]
+  <CF:art149-B:parunico> Parágrafo único Os tributos de que trata o caput observarão as imunidades previstas no art. 150, VI, não se aplicando a ambos os tributos o disposto no art. 195, § 7º. [EC 132]
+<CF:art149-C:caput> Art. 149-C O produto da arrecadação do imposto previsto no art. 156-A e da contribuição prevista no art. 195, V, incidentes sobre operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações, será integralmente destinado ao ente federativo contratante, mediante redução a zero das alíquotas do imposto e da contribuição devidos aos demais entes e equivalente elevação da alíquota do tributo devido ao ente contratante. [EC 132]
+  <CF:art149-C:par1> § 1 As operações de que trata o caput poderão ter alíquotas reduzidas de modo uniforme, nos termos de lei complementar. [EC 132]
+  <CF:art149-C:par2> § 2 Lei complementar poderá prever hipóteses em que não se aplicará o disposto no caput e no § 1º. [EC 132]
+  <CF:art149-C:par3> § 3 Nas importações efetuadas pela administração pública direta, por autarquias e por fundações públicas, o disposto no art. 150, VI, "a", será implementado na forma do disposto no caput e no § 1º, assegurada a igualdade de tratamento em relação às aquisições internas. [EC 132]
+<CF:art150:caput> Art. 150 Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+    <CF:art150:incI> I - exigir ou aumentar tributo sem lei que o estabeleça;
+    <CF:art150:incII> II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+    <CF:art150:incIII> III - cobrar tributos:
+      <CF:art150:incIII:alia> a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado;
+      <CF:art150:incIII:alib> b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou;
+      <CF:art150:incIII:alic> c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b; [EC 42]
+    <CF:art150:incIV> IV - utilizar tributo com efeito de confisco;
+    <CF:art150:incV> V - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;
+    <CF:art150:incVI> VI - instituir impostos sobre:
+      <CF:art150:incVI:alia> a) patrimônio, renda ou serviços, uns dos outros;
+      <CF:art150:incVI:alib> b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; [EC 132]
+      <CF:art150:incVI:alic> c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
+      <CF:art150:incVI:alid> d) livros, jornais, periódicos e o papel destinado a sua impressão.
+      <CF:art150:incVI:alie> e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser. [EC 75]
+  <CF:art150:par1> § 1 A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. [EC 42]
+  <CF:art150:par2> § 2 A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes. [EC 132]
+  <CF:art150:par3> § 3 - As vedações do inciso VI, "a", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+  <CF:art150:par4> § 4 - As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
+  <CF:art150:par5> § 5 - A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.
+  <CF:art150:par6> § 6 Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2.º, XII, g. [EC 3]
+  <CF:art150:par7> § 7 A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido. [EC 3]
+<CF:art151:caput> Art. 151 É vedado à União:
+    <CF:art151:incI> I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões do País;
+    <CF:art151:incII> II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes;
+    <CF:art151:incIII> III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+<CF:art152:caput> Art. 152 É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
+<CF:art153:caput> Art. 153 Compete à União instituir impostos sobre:
+    <CF:art153:incI> I - importação de produtos estrangeiros;
+    <CF:art153:incII> II - exportação, para o exterior, de produtos nacionais ou nacionalizados;
+    <CF:art153:incIII> III - renda e proventos de qualquer natureza;
+    <CF:art153:incIV> IV - produtos industrializados;
+    <CF:art153:incV> V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários;
+    <CF:art153:incVI> VI - propriedade territorial rural;
+    <CF:art153:incVII> VII - grandes fortunas, nos termos de lei complementar.
+    <CF:art153:incVIII> VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar. [EC 132]
+  <CF:art153:par1> § 1 É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
+  <CF:art153:par2> § 2 O imposto previsto no inciso III:
+    <CF:art153:par2:incI> I - será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
+  <CF:art153:par3> § 3 O imposto previsto no inciso IV:
+    <CF:art153:par3:incI> I - será seletivo, em função da essencialidade do produto;
+    <CF:art153:par3:incII> II - será não-cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
+    <CF:art153:par3:incIII> III - não incidirá sobre produtos industrializados destinados ao exterior.
+    <CF:art153:par3:incIV> IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei. [EC 42]
+  <CF:art153:par4> § 4 O imposto previsto no inciso VI do capu t: [EC 42]
+    <CF:art153:par4:incI> I - será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas; [EC 42]
+    <CF:art153:par4:incII> II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; [EC 42]
+    <CF:art153:par4:incIII> III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. [EC 42]
+  <CF:art153:par5> § 5 O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
+    <CF:art153:par5:incI> I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+    <CF:art153:par5:incII> II - setenta por cento para o Município de origem.
+  <CF:art153:par6> § 6 O imposto previsto no inciso VIII do caput deste artigo: [EC 132]
+    <CF:art153:par6:incI> I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; [EC 132]
+    <CF:art153:par6:incII> II - incidirá uma única vez sobre o bem ou serviço; [EC 132]
+    <CF:art153:par6:incIII> III - não integrará sua própria base de cálculo; [EC 132]
+    <CF:art153:par6:incIV> IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; [EC 132]
+    <CF:art153:par6:incV> V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos; [EC 132]
+    <CF:art153:par6:incVI> VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; [EC 132]
+    <CF:art153:par6:incVII> VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto. [EC 132]
