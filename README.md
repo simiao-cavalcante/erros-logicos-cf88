@@ -4,7 +4,17 @@ Auditoria automatizada do texto vigente da Constituição Federal de 1988 e do A
 
 **Relatório interativo:** https://simiao-cavalcante.github.io/erros-logicos-cf88/
 
-O projeto adapta ao direito brasileiro o método do estudo [*Formally detecting logical errors in US law*](https://lexifina.com/blog/logical-errors-in-us-law), da Lexifina, que encontrou 2.365 erros lógicos no US Code e no Code of Federal Regulations.
+O ponto de partida é o estudo [*Formally detecting logical errors in US law*](https://lexifina.com/blog/logical-errors-in-us-law), da Lexifina, que afirma ter encontrado 2.365 erros lógicos no US Code e no Code of Federal Regulations.
+
+**Este projeto não usa prova formal.** Seguimos a crítica de que as “formalizações” em Lean desse tipo guardam o texto como strings e só provam checagens estruturais, enquanto as contradições são achadas por modelos de linguagem. Aqui cada camada é declarada pelo que é:
+
+| Camada | Como é feita | O que pode afirmar |
+|---|---|---|
+| Estrutura, remissões, numerais, pontuação | scripts determinísticos | resultado reproduzível: o alvo existe ou não, o numeral bate ou não |
+| Conflitos de sentido (valores, regras, definições) | leitura por modelo de linguagem (Claude), em duas passadas | candidatos; cada um foi conferido literalmente no texto oficial |
+| Erros graves | conferência no texto publicado da emenda de origem | o trecho existe como citado |
+
+Dos oito erros graves, três vêm dos scripts (remissões a dispositivo revogado) e cinco da leitura por modelo. Nenhum achado foi validado por revisão jurídica independente; contestações são bem-vindas nas *issues*.
 
 ## Resultado
 
@@ -60,7 +70,7 @@ HTML do Planalto ──► parse_cf.py ──► data/cf88.json (árvore de disp
    - `checks.py`: sequência de artigos, parágrafos, incisos e alíneas; parágrafo único ao lado de parágrafos numerados; pontuação das enumerações conforme a posição de cada item.
    - `refs.py`: extrai remissões absolutas (“§ 4º do art. 39”, “arts. 37, XI, e 39, § 4º”) e relativas (“inciso II do caput deste artigo”) e verifica se o alvo existe e está vigente.
    - `numerals.py`: confere “5 (cinco)”, “7,2% (sete inteiros e dois décimos por cento)” etc.
-3. **Leitura semântica.** O texto foi dividido em sete blocos (`data/chunks/`), lidos em paralelo por modelos de linguagem instruídos a procurar valores, regras e definições conflitantes. Os candidatos estão em `data/sem/`. Cada um foi relido contra o texto; de cerca de 50, ficaram 24 (`data/sem_verified.json`).
+3. **Leitura semântica (modelo de linguagem).** O texto foi dividido em sete blocos (`data/chunks/`), lidos em paralelo por instâncias do Claude instruídas a procurar valores, regras e definições conflitantes. Os candidatos brutos estão em `data/sem/`. Uma segunda passada, também feita por modelo, releu cada candidato contra o texto e descartou os fracos: de cerca de 50, ficaram 24 (`data/sem_verified.json`). Essa camada não é determinística nem formal.
 4. **Conferência.** Os achados graves foram checados no texto publicado da emenda de origem (`raw/emc/`), para separar erro da emenda de erro da compilação.
 
 ## Reproduzir

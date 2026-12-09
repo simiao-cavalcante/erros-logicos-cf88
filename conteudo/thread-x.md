@@ -1,18 +1,16 @@
 1/
-Um estudo americano transcreveu todo o direito federal dos EUA para uma linguagem de prova formal e encontrou 2.365 erros lógicos nas leis.
+Testei na Constituição de 1988 uma ideia que circulou nos EUA: procurar, de forma sistemática, erros lógicos no texto da lei.
 
-Apliquei o mesmo método à Constituição de 1988.
-
-Resultado: 78 defeitos de texto. Oito mudam o efeito da norma. 🧵
+Resultado: 78 defeitos de texto na CF e no ADCT. Oito mudam o efeito da norma, e dois vieram de uma emenda promulgada há seis dias. 🧵
 
 2/
-Converti o texto vigente do Planalto em 3.383 dispositivos e rodei verificadores automáticos:
+O que fiz, sem exagero:
 
-– numeração (LC 95/98)
-– 1.025 remissões internas
-– 339 pares de numeral e extenso
+– scripts conferem estrutura, 1.025 remissões internas e 339 numerais por extenso
+– IA (Claude) lê o texto atrás de conflitos de sentido
+– cada achado grave é conferido na emenda publicada
 
-Depois, leitura semântica em paralelo com IA e segunda leitura de cada achado.
+Não é prova formal. E isso importa (ver 9/).
 
 3/
 O erro mais recente tem seis dias.
@@ -47,9 +45,9 @@ O padrão mais comum: 44 vezes uma emenda acrescentou inciso no fim de uma lista
 É lapso pequeno, mas revela a causa de quase tudo: a emenda altera um ponto e não olha o entorno.
 
 9/
-A boa notícia: a CF não tem número de dispositivo duplicado nem remissão a artigo inexistente na parte permanente.
+Sobre método: o estudo americano que inspirou isto foi criticado porque a parte "formal" (Lean) só checa estrutura e quem achou as contradições foi o LLM.
 
-E quase todos esses erros seriam detectados por uma checagem automática da PEC antes da votação.
+Crítica justa. Dos meus 8 erros graves, 3 vêm de script e 5 de leitura por IA, todos conferidos no texto oficial.
 
 10/
 Relatório interativo, com mapa dos artigos e todos os achados:
@@ -58,5 +56,4 @@ https://simiao-cavalcante.github.io/erros-logicos-cf88/
 Código, dados e método (open source):
 https://github.com/simiao-cavalcante/erros-logicos-cf88
 
-Estudo original:
-https://lexifina.com/blog/logical-errors-in-us-law
+Achou erro no meu levantamento? Abra uma issue no repositório.
